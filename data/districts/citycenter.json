@@ -1,0 +1,221 @@
+{
+  "district": {
+    "id": "citycenter",
+    "name": "City Center — Myeongdong / Euljiro / Namdaemun",
+    "line": "#00a4e3",
+    "palette": {
+      "day": { "sky": "#cfe4ff", "fog": "#d6e6f5", "ground": "#b9b3ad" },
+      "night": { "sky": "#0b1026", "fog": "#0b1026", "ground": "#1c1d28" }
+    },
+    "spawn": [0, 30],
+    "bounds": { "minX": -40, "maxX": 40, "minZ": -40, "maxZ": 40 },
+    "spots": [
+      {
+        "id": "citycenter-kbeauty",
+        "name": "Myeongdong K-Beauty Street",
+        "anchor": [-26, 10],
+        "landmark": "beautyStore",
+        "prompt": "Browse the K-beauty street",
+        "dialogue": "citycenter-kbeauty",
+        "card": "kbeauty"
+      },
+      {
+        "id": "citycenter-gyoja",
+        "name": "Myeongdong Gyoja (since 1966)",
+        "anchor": [14, 18],
+        "landmark": "kiosk",
+        "prompt": "Line up for kalguksu",
+        "card": "gyoja"
+      },
+      {
+        "id": "citycenter-nanta",
+        "name": "Nanta Cooking-Drum Show",
+        "anchor": [30, -4],
+        "landmark": "kiosk",
+        "prompt": "Catch the Nanta show",
+        "card": "nanta"
+      },
+      {
+        "id": "citycenter-deoksugung",
+        "name": "Deoksugung Evening Stroll",
+        "anchor": [-30, -16],
+        "landmark": "deoksugung",
+        "prompt": "Stroll the palace wall",
+        "card": "deoksugung"
+      },
+      {
+        "id": "citycenter-ntower",
+        "name": "N Seoul Tower & Love Locks",
+        "anchor": [4, -32],
+        "landmark": "nTower",
+        "prompt": "Ride up to the tower",
+        "card": "ntower"
+      },
+      {
+        "id": "citycenter-nogari",
+        "name": "Euljiro Nogari Alley",
+        "anchor": [26, 32],
+        "landmark": "kiosk",
+        "prompt": "Pull up a plastic stool",
+        "dialogue": "citycenter-nogari",
+        "card": "nogari",
+        "vocab": ["soju", "chimaek"]
+      }
+    ],
+    "npcs": [
+      {
+        "id": "cc-shopper",
+        "palette": { "body": "#ff6f91", "hair": "#2b2b3a", "pants": "#3a3f5c" },
+        "spawn": [-20, 6],
+        "wander": 4,
+        "dialogue": "citycenter-shopper"
+      },
+      {
+        "id": "cc-ajumma",
+        "palette": { "body": "#5aa9e6", "hair": "#1f1f2e", "pants": "#37474f" },
+        "spawn": [10, 22],
+        "wander": 3,
+        "dialogue": "citycenter-ajumma"
+      },
+      {
+        "id": "cc-officeworker",
+        "palette": { "body": "#26323a", "hair": "#15151f", "pants": "#1e2730" },
+        "spawn": [22, 28],
+        "wander": 4,
+        "dialogue": "citycenter-officeworker"
+      }
+    ]
+  },
+  "dialogue": {
+    "citycenter-kbeauty": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Shop Clerk",
+          "text": "Eoseo oseyo! Welcome! First time on Myeongdong's beauty street?",
+          "choices": [
+            { "label": "Yes — where do I start?", "to": "n2" },
+            { "label": "Just looking, thanks", "to": "n3" }
+          ]
+        },
+        "n2": {
+          "speaker": "Shop Clerk",
+          "text": "Take the free samples — every store hands them out. Try a sheet mask before you buy a whole box.",
+          "to": "n4"
+        },
+        "n3": {
+          "speaker": "Shop Clerk",
+          "text": "Of course! Look out for '1+1' signs — buy one, get one free is everywhere here.",
+          "to": "n4"
+        },
+        "n4": {
+          "speaker": "Shop Clerk",
+          "text": "Bring your passport — most shops give instant tax refunds for tourists. Enjoy Myeongdong!",
+          "end": true
+        }
+      }
+    },
+    "citycenter-nogari": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Alley Regular",
+          "text": "Pull up a stool! This is Nogari Alley — Euljiro's old printing district turns into one big open-air pub at night.",
+          "choices": [
+            { "label": "What do I order?", "to": "n2" },
+            { "label": "What's 'nogari'?", "to": "n3" }
+          ]
+        },
+        "n2": {
+          "speaker": "Alley Regular",
+          "text": "A frosty draft beer and dried pollack to gnaw on. Pair beer and chicken and you've got chimaek — pure bliss.",
+          "to": "n4"
+        },
+        "n3": {
+          "speaker": "Alley Regular",
+          "text": "Nogari is dried baby pollack — chewy, salty, the perfect thing to chew between sips. Some folks chase it with soju too.",
+          "to": "n4"
+        },
+        "n4": {
+          "speaker": "Alley Regular",
+          "text": "Geonbae! Stools spill into the street once the offices empty out — that's the real Euljiro.",
+          "end": true
+        }
+      }
+    },
+    "citycenter-shopper": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Shopper",
+          "text": "The street food carts get going around dusk — the egg bread and tornado potatoes are daebak!",
+          "end": true
+        }
+      }
+    },
+    "citycenter-ajumma": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Ajumma",
+          "text": "Hungry? The Gyoja place has been making the same kalguksu since 1966. Worth the line, I promise.",
+          "end": true
+        }
+      }
+    },
+    "citycenter-officeworker": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Office Worker",
+          "text": "Work's done — heading to Euljiro for a cold one. It's bulgeum, after all!",
+          "end": true
+        }
+      }
+    }
+  },
+  "cards": {
+    "kbeauty": {
+      "spot": "Myeongdong K-Beauty Street",
+      "why": "Myeongdong is the dense heart of Korea's cosmetics boom, where flagship skincare and makeup stores line both sides of the street and clerks wave free samples at passersby.",
+      "term": "hwajangpum",
+      "romanization": "hwa-jang-pum",
+      "tip": "Watch for '1+1' deals and show your passport for an instant tourist tax refund on bigger purchases."
+    },
+    "gyoja": {
+      "spot": "Myeongdong Gyoja",
+      "why": "Myeongdong Gyoja has served the same hand-cut kalguksu (knife-cut noodle soup) and dumplings since 1966, and the queue out the door is part of the experience.",
+      "term": "kalguksu",
+      "romanization": "kal-guk-su",
+      "tip": "The menu is tiny on purpose — just order the kalguksu, and the free spicy kimchi refills are a meal in themselves."
+    },
+    "nanta": {
+      "spot": "Nanta Cooking-Drum Show",
+      "why": "Nanta is Korea's longest-running non-verbal comedy show, set in a kitchen where chefs turn knives, pans and chopping boards into a samulnori-style drum performance.",
+      "term": "samulnori",
+      "romanization": "sa-mul-no-ri",
+      "tip": "It's wordless slapstick, so no Korean needed — sit near the front and you might get pulled on stage."
+    },
+    "deoksugung": {
+      "spot": "Deoksugung Palace",
+      "why": "Deoksugung is the only Seoul palace blending Korean halls with Western-style stone buildings, and its stone-wall road glows beautifully on an evening stroll.",
+      "term": "gungwol",
+      "romanization": "gung-wol",
+      "tip": "Catch the royal guard-changing ceremony at the main gate, then walk the famous Deoksugung stone-wall path at dusk."
+    },
+    "ntower": {
+      "spot": "N Seoul Tower",
+      "why": "Perched on Namsan mountain, N Seoul Tower lights up the skyline and its fences are blanketed in thousands of 'love locks' left by couples.",
+      "term": "Namsan",
+      "romanization": "nam-san",
+      "tip": "Take the Namsan cable car up for the view, and bring your own padlock if you want to add one to the love-lock fences."
+    },
+    "nogari": {
+      "spot": "Euljiro Nogari Alley",
+      "why": "By night Euljiro's old printing-and-hardware district fills with plastic stools and cheap draft beer, where office workers unwind over nogari (dried pollack) snacks.",
+      "term": "nogari",
+      "romanization": "no-ga-ri",
+      "tip": "Order a draft beer and dried pollack, grab a street-side stool, and you've found the city's most relaxed retro nightlife."
+    }
+  }
+}

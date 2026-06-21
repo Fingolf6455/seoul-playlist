@@ -1,0 +1,247 @@
+{
+  "district": {
+    "id": "gwanghwamun",
+    "name": "Gwanghwamun",
+    "line": "#ef7c1c",
+    "palette": {
+      "day": { "sky": "#bfe6ff", "fog": "#d6ecff", "ground": "#b7a98a" },
+      "night": { "sky": "#0b1026", "fog": "#0b1026", "ground": "#23202c" }
+    },
+    "spawn": [0, 8],
+    "bounds": { "minX": -40, "maxX": 40, "minZ": -40, "maxZ": 40 },
+    "spots": [
+      {
+        "id": "gwanghwamun-cu",
+        "name": "CU Convenience Store",
+        "anchor": [9, 2],
+        "landmark": "kiosk",
+        "prompt": "Buy a T-money card",
+        "situation": "tmoney",
+        "card": "tmoney"
+      },
+      {
+        "id": "gwanghwamun-makgeolli",
+        "name": "Insadong Makgeolli Pub",
+        "anchor": [-15, -1],
+        "landmark": "kiosk",
+        "prompt": "Pull up a stool",
+        "dialogue": "gwanghwamun-makgeolli",
+        "card": "makgeolli",
+        "vocab": ["makgeolli"]
+      },
+      {
+        "id": "gwanghwamun-sejong",
+        "name": "King Sejong Statue",
+        "anchor": [0, -13],
+        "landmark": "sejongStatue",
+        "prompt": "Greet King Sejong",
+        "dialogue": "gwanghwamun-sejong",
+        "card": "sejong"
+      },
+      {
+        "id": "gwanghwamun-yi",
+        "name": "Admiral Yi Sun-sin Statue",
+        "anchor": [15, -25],
+        "landmark": "yiStatue",
+        "prompt": "Stand before the Admiral",
+        "card": "yi"
+      },
+      {
+        "id": "gwanghwamun-gyeongbokgung",
+        "name": "Gyeongbokgung Palace",
+        "anchor": [-22, -31],
+        "landmark": "hanok",
+        "prompt": "Enter the palace",
+        "situation": "hanbok",
+        "card": "hanbok"
+      },
+      {
+        "id": "gwanghwamun-cheonggyecheon",
+        "name": "Cheonggyecheon Stream",
+        "anchor": [25, 19],
+        "landmark": "cheonggyecheon",
+        "prompt": "Walk down to the water",
+        "card": "cheonggyecheon"
+      }
+    ],
+    "npcs": [
+      {
+        "id": "gw-haebangchon-guard",
+        "palette": { "body": "#3a6ea5", "hair": "#1a1a2e" },
+        "spawn": [4, -10],
+        "wander": 3,
+        "dialogue": "gw-guard"
+      },
+      {
+        "id": "gw-tourist",
+        "palette": { "body": "#f4a259", "hair": "#2b2b3a" },
+        "spawn": [-6, 4],
+        "wander": 4,
+        "dialogue": "gw-tourist"
+      },
+      {
+        "id": "gw-halmeoni",
+        "palette": { "body": "#8e7dbe", "hair": "#cfc9d6" },
+        "spawn": [18, 12],
+        "wander": 3,
+        "dialogue": "gw-halmeoni"
+      }
+    ]
+  },
+  "dialogue": {
+    "gwanghwamun-makgeolli": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Pub Ajumma",
+          "text": "Anjuseyo, sit, sit! It's raining — and rainy days are made for makgeolli and a hot pajeon pancake. Kettle or bottle?",
+          "choices": [
+            { "label": "A kettle to share", "to": "n2" },
+            { "label": "What is makgeolli?", "to": "n3" }
+          ]
+        },
+        "n2": {
+          "speaker": "Pub Ajumma",
+          "text": "Good choice. Stir the kettle first — the rice settles at the bottom. Now pour for me, and I'll pour for you. Never fill your own cup, that's our way.",
+          "to": "n4"
+        },
+        "n3": {
+          "speaker": "Pub Ajumma",
+          "text": "Milky rice wine, lightly fizzy, only about six percent. Farmers have drunk it for centuries. Sweet, sour, a little cloudy — like Seoul in the rain.",
+          "to": "n4"
+        },
+        "n4": {
+          "speaker": "Pub Ajumma",
+          "text": "Geonbae! Bottoms up. Now eat some pajeon before the next pour — that's the rule. Welcome to Insadong.",
+          "end": true
+        }
+      }
+    },
+    "gwanghwamun-sejong": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Guide",
+          "text": "That golden seated king is Sejong the Great. In 1443 he gave Korea its own alphabet, Hangeul, so even farmers could read and write.",
+          "choices": [
+            { "label": "Why a new alphabet?", "to": "n2" },
+            { "label": "What's at his feet?", "to": "n3" }
+          ]
+        },
+        "n2": {
+          "speaker": "Guide",
+          "text": "Before Hangeul, Koreans wrote with Chinese characters — years of study, only for the elite. Sejong wrote that a wise man could learn his letters in a morning, a fool in ten days.",
+          "to": "n4"
+        },
+        "n3": {
+          "speaker": "Guide",
+          "text": "A celestial globe, a sundial and a rain gauge — inventions from his reign. Behind him, stairs lead down to a little museum about Hangeul. Free to enter.",
+          "to": "n4"
+        },
+        "n4": {
+          "speaker": "Guide",
+          "text": "Look past him: the boulevard runs straight to Gwanghwamun Gate and the palace. King and gate, lined up on purpose. Enjoy the plaza.",
+          "end": true
+        }
+      }
+    },
+    "gw-guard": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Gate Sentry",
+          "text": "Welcome to Gwanghwamun Plaza, the heart of Seoul. Palace to the north, statues down the middle, a stream to the east. New here?",
+          "choices": [
+            { "label": "Where do I start?", "to": "n2" },
+            { "label": "Just looking around", "to": null }
+          ]
+        },
+        "n2": {
+          "speaker": "Gate Sentry",
+          "text": "Grab a T-money card at the CU store first — you'll need it for everything. Then the whole city opens up by subway. Off you go.",
+          "end": true
+        }
+      }
+    },
+    "gw-tourist": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Fellow Traveler",
+          "text": "Did you catch the changing of the royal guard at the palace gate? Drums, flags, the works — they do it on the hour through the day.",
+          "choices": [
+            { "label": "I'll go watch", "to": "n2" },
+            { "label": "Maybe later", "to": null }
+          ]
+        },
+        "n2": {
+          "speaker": "Fellow Traveler",
+          "text": "Daebak, you'll love it. Rent a hanbok nearby and you get into the palace free — and the photos are unreal. See you in there!",
+          "end": true
+        }
+      }
+    },
+    "gw-halmeoni": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Halmeoni",
+          "text": "Aigoo, sit a moment by the stream, dear. Cheonggyecheon was a covered-over highway once. Now look — clean water right through downtown.",
+          "choices": [
+            { "label": "It's beautiful", "to": "n2" },
+            { "label": "Thank you, halmeoni", "to": null }
+          ]
+        },
+        "n2": {
+          "speaker": "Halmeoni",
+          "text": "Come back after dark — they light it all up, and lovers walk the stepping-stones. Mind your step on the rocks. Be well.",
+          "end": true
+        }
+      }
+    }
+  },
+  "cards": {
+    "hanbok": {
+      "spot": "Gyeongbokgung Palace",
+      "why": "Gyeongbokgung was the main royal palace of the Joseon dynasty, first built in 1395 and rebuilt after wars and colonial demolition, and anyone wearing hanbok walks through its gates for free.",
+      "term": "hanbok",
+      "romanization": "han-bok",
+      "tip": "Rent a hanbok from a shop near the palace and your entry ticket is waived — it pays for itself and the photos are unforgettable."
+    },
+    "sejong": {
+      "spot": "King Sejong Statue",
+      "why": "Sejong the Great commissioned Hangeul, Korea's phonetic alphabet, in the 1440s so ordinary people could finally read and write instead of only the elite who knew Chinese characters.",
+      "term": "Hangeul",
+      "romanization": "han-geul",
+      "tip": "Duck into the free Story of King Sejong museum beneath the statue to see the actual letter shapes and the inventions of his reign."
+    },
+    "yi": {
+      "spot": "Admiral Yi Sun-sin Statue",
+      "why": "Admiral Yi Sun-sin never lost a naval battle against the invading Japanese in the 1590s, famously winning at Myeongnyang with only thirteen ships, which is why his sword-bearing statue guards the plaza.",
+      "term": "geobukseon",
+      "romanization": "geo-buk-seon",
+      "tip": "Look for the model of his armored 'turtle ship' geobukseon in front of the statue — it was one of the world's first ironclad warships."
+    },
+    "cheonggyecheon": {
+      "spot": "Cheonggyecheon Stream",
+      "why": "Cheonggyecheon was buried under an elevated highway for decades until the city tore the road down in 2005 and restored the stream, turning gray concrete back into a green walkway through downtown Seoul.",
+      "term": "cheonggyecheon",
+      "romanization": "cheong-gye-cheon",
+      "tip": "Walk down to water level and follow it east — it's a cool, car-free shortcut, and after dark the whole stream is lit up."
+    },
+    "makgeolli": {
+      "spot": "Insadong Makgeolli Pub",
+      "why": "Makgeolli is an ancient milky rice wine that Korean farmers have drunk for centuries, and Insadong's old alleyways are full of cozy pubs that serve it from a brass kettle alongside savory pajeon pancakes.",
+      "term": "makgeolli",
+      "romanization": "mak-geol-li",
+      "tip": "Always pour for others and let them pour for you — filling your own cup is a small faux pas at a Korean table."
+    },
+    "tmoney": {
+      "spot": "CU Convenience Store",
+      "why": "T-money is Seoul's rechargeable transit card, sold at any convenience store like CU, and a single tap pays for the subway, buses and even snacks — making it the first thing every traveler should buy.",
+      "term": "T-money",
+      "romanization": "ti-mo-ni",
+      "tip": "Top it up with cash at the CU counter or a station machine, and tap on every leg of your trip to get free or discounted transfers within 30 minutes."
+    }
+  }
+}

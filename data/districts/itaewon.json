@@ -1,0 +1,188 @@
+{
+  "district": {
+    "id": "itaewon",
+    "name": "Itaewon",
+    "line": "#cd7c2f",
+    "palette": {
+      "day": { "sky": "#bfe6ff", "fog": "#dde4ee", "ground": "#a89b86" },
+      "night": { "sky": "#0b1026", "fog": "#0b1026", "ground": "#221f29" }
+    },
+    "spawn": [0, 10],
+    "bounds": { "minX": -40, "maxX": 40, "minZ": -40, "maxZ": 40 },
+    "spots": [
+      {
+        "id": "itaewon-worldfood",
+        "name": "World Food Street",
+        "anchor": [-14, -2],
+        "landmark": "kiosk",
+        "prompt": "Stroll the food street",
+        "dialogue": "itaewon-worldfood",
+        "card": "worldfood",
+        "vocab": ["samgyeopsal"]
+      },
+      {
+        "id": "itaewon-mosque",
+        "name": "Seoul Central Mosque",
+        "anchor": [-20, -28],
+        "landmark": "mosque",
+        "prompt": "Climb to the mosque",
+        "card": "mosque"
+      },
+      {
+        "id": "itaewon-jazz",
+        "name": "All That Jazz",
+        "anchor": [18, -6],
+        "landmark": "jazzClub",
+        "prompt": "Step into the jazz club",
+        "card": "jazz"
+      },
+      {
+        "id": "itaewon-jjimjilbang",
+        "name": "Dragon Hill Spa",
+        "anchor": [24, 20],
+        "landmark": "kiosk",
+        "prompt": "Enter the jjimjilbang",
+        "situation": "jjimjilbang",
+        "card": "jjimjilbang",
+        "vocab": ["jjimjilbang", "ondol"]
+      }
+    ],
+    "npcs": [
+      {
+        "id": "it-kebab-cook",
+        "palette": { "body": "#c1442e", "hair": "#1f1a17" },
+        "spawn": [-11, 3],
+        "wander": 3,
+        "dialogue": "it-kebab-cook"
+      },
+      {
+        "id": "it-expat",
+        "palette": { "body": "#2f8f83", "hair": "#3a2f28" },
+        "spawn": [10, 6],
+        "wander": 4,
+        "dialogue": "it-expat"
+      },
+      {
+        "id": "it-spa-regular",
+        "palette": { "body": "#d98cae", "hair": "#2b2b3a" },
+        "spawn": [20, 16],
+        "wander": 3,
+        "dialogue": "it-spa-regular"
+      }
+    ]
+  },
+  "dialogue": {
+    "itaewon-worldfood": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Food Street Guide",
+          "text": "Welcome to Itaewon's World Food Street. One block has Turkish kebabs, Thai curry, Indian thali, halal grills — more flags than a stadium. This neighborhood grew up beside the old US Army base, so the world moved in.",
+          "choices": [
+            { "label": "Where's the Korean food?", "to": "n2" },
+            { "label": "Why so international?", "to": "n3" }
+          ]
+        },
+        "n2": {
+          "speaker": "Food Street Guide",
+          "text": "Right here too. Duck into a grill house for samgyeopsal — fatty pork belly you cook yourself on the table. Wrap a slice in lettuce with garlic and ssamjang, eat it in one bite. That's the Korean way.",
+          "to": "n4"
+        },
+        "n3": {
+          "speaker": "Food Street Guide",
+          "text": "The American garrison sat next door in Yongsan for decades, and traders, soldiers and embassies all clustered here. The base has moved out now, but Itaewon stayed Seoul's most multicultural square mile.",
+          "to": "n4"
+        },
+        "n4": {
+          "speaker": "Food Street Guide",
+          "text": "Walk it slowly and eat in small bites — the joy is tasting six countries in one street. Mat-itge deuseyo. Enjoy your meal.",
+          "end": true
+        }
+      }
+    },
+    "it-kebab-cook": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Kebab Cook",
+          "text": "Fresh doner, my friend! I've carved kebabs on this corner of Itaewon since before half these shops opened. With or without the spicy sauce?",
+          "choices": [
+            { "label": "Load it up, spicy!", "to": "n2" },
+            { "label": "Just looking, thanks", "to": null }
+          ]
+        },
+        "n2": {
+          "speaker": "Kebab Cook",
+          "text": "Daebak, a brave one! Eat it walking — that's the rule here. The mosque's just up the hill if you want halal proper. Afiyet olsun, enjoy!",
+          "end": true
+        }
+      }
+    },
+    "it-expat": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Itaewon Regular",
+          "text": "First time in Itaewon? It's the one corner of Seoul where you'll hear ten languages on one street. People come for the food, stay for the late nights.",
+          "choices": [
+            { "label": "Any tips?", "to": "n2" },
+            { "label": "Just passing through", "to": null }
+          ]
+        },
+        "n2": {
+          "speaker": "Itaewon Regular",
+          "text": "Climb to the mosque for the view, catch live jazz after dark, and if you're worn out, soak it off at the jjimjilbang up by the river. The hill's steep — pace yourself.",
+          "end": true
+        }
+      }
+    },
+    "it-spa-regular": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Spa Regular",
+          "text": "Heading into Dragon Hill? Big place — pools, saunas, the works. First time at a jjimjilbang?",
+          "choices": [
+            { "label": "Yes, what do I do?", "to": "n2" },
+            { "label": "I know the drill", "to": null }
+          ]
+        },
+        "n2": {
+          "speaker": "Spa Regular",
+          "text": "Shower first, then soak. Put on the loose spa clothes for the shared sauna floors. Roll your towel into the little sheep-horn hat — everyone does it. Then just sweat and nap. You'll come out new.",
+          "end": true
+        }
+      }
+    }
+  },
+  "cards": {
+    "worldfood": {
+      "spot": "World Food Street",
+      "why": "Itaewon grew up next to the former US Army garrison in Yongsan, drawing soldiers, embassies and traders from everywhere, which is why one short street now packs Turkish, Thai, Indian, halal and Korean kitchens side by side.",
+      "term": "samgyeopsal",
+      "romanization": "sam-gyeop-sal",
+      "tip": "Order samgyeopsal at a Korean grill and cook the pork belly yourself — wrap a slice in lettuce with garlic and ssamjang and eat the whole parcel in one bite."
+    },
+    "mosque": {
+      "spot": "Seoul Central Mosque",
+      "why": "Seoul Central Mosque, opened in 1976 atop a hill in Itaewon, was Korea's first and is still its largest mosque, and the Muslim-friendly halal restaurants on the alley below grew up to serve its worshippers.",
+      "term": "Iseullam",
+      "romanization": "i-seul-lam",
+      "tip": "Visitors are welcome outside of prayer times — dress modestly with shoulders and knees covered, and the lane downhill is the place to find genuine halal food in Seoul."
+    },
+    "jazz": {
+      "spot": "All That Jazz",
+      "why": "All That Jazz opened in Itaewon in 1976 and is Korea's oldest jazz club, a tiny room where local and touring musicians have played live sets nearly every night for decades.",
+      "term": "jaejeu",
+      "romanization": "jae-jeu",
+      "tip": "Come for an evening set, order a drink, and let the band play — it's small and intimate, so arrive a little early to grab a seat near the stage."
+    },
+    "jjimjilbang": {
+      "spot": "Dragon Hill Spa",
+      "why": "A jjimjilbang is a Korean bathhouse-and-sauna spa, open around the clock, and Dragon Hill Spa in Yongsan is one of Seoul's biggest, with hot and cold pools, themed sauna rooms and floors warmed by ondol heating.",
+      "term": "jjimjilbang",
+      "romanization": "jjim-jil-bang",
+      "tip": "Shower before you soak, change into the loose spa clothes for the mixed sauna floors, and fold your towel into the famous little 'sheep-horn' hat to keep your head cool."
+    }
+  }
+}

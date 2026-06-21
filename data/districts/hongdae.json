@@ -1,0 +1,226 @@
+{
+  "district": {
+    "id": "hongdae",
+    "name": "Hongdae",
+    "line": "#00a84d",
+    "palette": {
+      "day": { "sky": "#bfe6ff", "fog": "#d2ecff", "ground": "#9ccf7e" },
+      "night": { "sky": "#0b1026", "fog": "#0b1026", "ground": "#243018" }
+    },
+    "spawn": [0, 8],
+    "bounds": { "minX": -40, "maxX": 40, "minZ": -40, "maxZ": 40 },
+    "spots": [
+      {
+        "id": "hongdae-busking",
+        "name": "Busking Street",
+        "anchor": [-22, -12],
+        "landmark": "hongdaeStage",
+        "prompt": "Join the crowd",
+        "dialogue": "hongdae-busk",
+        "situation": "busking",
+        "card": "busking",
+        "vocab": ["daebak"]
+      },
+      {
+        "id": "hongdae-noraebang",
+        "name": "Noraebang",
+        "anchor": [20, -14],
+        "landmark": "kiosk",
+        "prompt": "Grab the mic",
+        "dialogue": "hongdae-noraebang",
+        "situation": "noraebang",
+        "card": "noraebang",
+        "vocab": ["noraebang"]
+      },
+      {
+        "id": "hongdae-club",
+        "name": "Dance Club",
+        "anchor": [22, 18],
+        "landmark": "kiosk",
+        "prompt": "Step inside",
+        "dialogue": "hongdae-club",
+        "card": "bulgeum",
+        "vocab": ["bulgeum"]
+      },
+      {
+        "id": "hongdae-seonyudo",
+        "name": "Seonyudo Eco-Park",
+        "anchor": [-24, 20],
+        "landmark": "kiosk",
+        "prompt": "Cross the bridge",
+        "card": "seonyudo"
+      },
+      {
+        "id": "hongdae-cafestreet",
+        "name": "Café Street",
+        "anchor": [0, -26],
+        "landmark": "kiosk",
+        "prompt": "Find a table",
+        "dialogue": "hongdae-cafe",
+        "card": "cafestreet"
+      }
+    ],
+    "npcs": [
+      {
+        "id": "hd-busker",
+        "palette": { "body": "#ff5d8f", "hair": "#22223b" },
+        "spawn": [-19, -9],
+        "wander": 3,
+        "dialogue": "hongdae-busk"
+      },
+      {
+        "id": "hd-student",
+        "palette": { "body": "#5ec5ff", "hair": "#2a2a40" },
+        "spawn": [4, -20],
+        "wander": 5,
+        "dialogue": "hongdae-student"
+      },
+      {
+        "id": "hd-barista",
+        "palette": { "body": "#c9a227", "hair": "#3a2a2a" },
+        "spawn": [-3, -23],
+        "wander": 2,
+        "dialogue": "hongdae-cafe"
+      }
+    ]
+  },
+  "dialogue": {
+    "hongdae-busk": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Busker",
+          "text": "Hey, you feel that beat? Hongdae's whole street is our stage tonight.",
+          "choices": [
+            { "label": "Let's go!", "to": "n2" },
+            { "label": "Just passing through", "to": null }
+          ]
+        },
+        "n2": {
+          "speaker": "Busker",
+          "text": "Daebak! Indie bands, B-boys, the works — every weekend, totally free. Clap on the beat with me!",
+          "end": true
+        }
+      }
+    },
+    "hongdae-noraebang": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Owner",
+          "text": "Looking for a song room? We've got private booths by the hour — sing as loud as you want.",
+          "choices": [
+            { "label": "Sign me up", "to": "n2" },
+            { "label": "I can't sing", "to": "n3" }
+          ]
+        },
+        "n2": {
+          "speaker": "Owner",
+          "text": "Perfect. Pick your tambourine, queue your track, and let it rip!",
+          "end": true
+        },
+        "n3": {
+          "speaker": "Owner",
+          "text": "Nobody can in here — that's the point. The booth's private and the score is just for fun.",
+          "to": "n2"
+        }
+      }
+    },
+    "hongdae-club": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Promoter",
+          "text": "It's Friday — bulgeum! The clubs along this street don't really get going till after midnight.",
+          "choices": [
+            { "label": "What's the move?", "to": "n2" },
+            { "label": "Too late for me", "to": null }
+          ]
+        },
+        "n2": {
+          "speaker": "Promoter",
+          "text": "Bar-hop the small live houses first, then dance till the first subway runs again at dawn. That's a real bulgeum.",
+          "end": true
+        }
+      }
+    },
+    "hongdae-cafe": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Barista",
+          "text": "Welcome! This whole lane is cafés — each one a different theme. Need a recommendation?",
+          "choices": [
+            { "label": "Somewhere quiet to study", "to": "n2" },
+            { "label": "Just the prettiest one", "to": "n3" }
+          ]
+        },
+        "n2": {
+          "speaker": "Barista",
+          "text": "Then grab a window seat upstairs. Seoul students basically live in cafés — order one drink, stay for hours.",
+          "end": true
+        },
+        "n3": {
+          "speaker": "Barista",
+          "text": "Try the rooftop two doors down — best photos at golden hour. Order an iced americano like everyone here does.",
+          "end": true
+        }
+      }
+    },
+    "hongdae-student": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Student",
+          "text": "First time in Hongdae? It's named after Hongik University — that's why it's all art kids and live music.",
+          "choices": [
+            { "label": "Where should I start?", "to": "n2" },
+            { "label": "Cool, thanks", "to": null }
+          ]
+        },
+        "n2": {
+          "speaker": "Student",
+          "text": "Walk the busking street after dark, hit a café when you crash, then cross over to Seonyudo if you want quiet.",
+          "end": true
+        }
+      }
+    }
+  },
+  "cards": {
+    "busking": {
+      "spot": "Hongdae Busking Street",
+      "why": "Hongdae grew up around Hongik University's art school, so its streets fill nightly with free shows from indie bands, singers and B-boy crews.",
+      "term": "daebak",
+      "romanization": "dae-bak",
+      "tip": "Crowds and the best acts peak on Friday and Saturday nights after 9pm near Hongik University Station exit 9."
+    },
+    "noraebang": {
+      "spot": "Hongdae Noraebang",
+      "why": "A noraebang is a private 'song room' you rent by the hour with friends — Korea's favorite way to keep the night going after dinner and drinks.",
+      "term": "noraebang",
+      "romanization": "no-rae-bang",
+      "tip": "Look for a 'coin noraebang' if you're solo — pay per song instead of per hour and sing as little or as long as you like."
+    },
+    "bulgeum": {
+      "spot": "Hongdae Dance Club",
+      "why": "Hongdae is Seoul's late-night clubbing heart, and Koreans call a big Friday out 'bulgeum' — 'fiery Friday' — when the dance floors stay packed past sunrise.",
+      "term": "bulgeum",
+      "romanization": "bul-geum",
+      "tip": "The subway stops around midnight and restarts near 5:30am, so plan to either dance until the first train or budget for a taxi home."
+    },
+    "seonyudo": {
+      "spot": "Seonyudo Eco-Park",
+      "why": "Seonyudo is a small island in the Han River where an old water-filtration plant was reborn as a garden park — overgrown tanks and pipes are now ponds, walkways and greenery.",
+      "term": "seom",
+      "romanization": "seom",
+      "tip": "Reach it on foot over Seonyugyo, the pedestrian-only arch bridge — it's a calm, leafy escape ten minutes from Hongdae's noise."
+    },
+    "cafestreet": {
+      "spot": "Hongdae Café Street",
+      "why": "Hongdae has one of Seoul's densest clusters of themed and dessert cafés, where students nurse a single iced americano for hours between classes and shows.",
+      "term": "kape",
+      "romanization": "ka-pe",
+      "tip": "It's normal to order just one drink and stay all afternoon — bring a laptop and you'll fit right in with the locals."
+    }
+  }
+}

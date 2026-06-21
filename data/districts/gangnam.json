@@ -1,0 +1,335 @@
+{
+  "district": {
+    "id": "gangnam",
+    "name": "Gangnam + Han River",
+    "line": "#d31145",
+    "palette": {
+      "day": { "sky": "#cfe6ff", "fog": "#dbeaf7", "ground": "#aab2bd" },
+      "night": { "sky": "#0b1026", "fog": "#0b1026", "ground": "#191c26" }
+    },
+    "spawn": [0, 12],
+    "bounds": { "minX": -40, "maxX": 40, "minZ": -40, "maxZ": 40 },
+    "spots": [
+      {
+        "id": "gangnam-garosugil",
+        "name": "Garosu-gil Tree-Lined Street",
+        "anchor": [-26, 8],
+        "landmark": "kiosk",
+        "prompt": "Wander the ginkgo street",
+        "dialogue": "gangnam-garosugil",
+        "card": "garosugil"
+      },
+      {
+        "id": "gangnam-coex",
+        "name": "COEX 3D Media Facade",
+        "anchor": [24, -6],
+        "landmark": "coexFacade",
+        "prompt": "Watch the giant wave",
+        "dialogue": "gangnam-coex",
+        "card": "coex"
+      },
+      {
+        "id": "gangnam-riverbike",
+        "name": "Ttareungi Sunset Ride",
+        "anchor": [-30, -20],
+        "landmark": "kiosk",
+        "prompt": "Grab a Ttareungi bike",
+        "dialogue": "gangnam-riverbike",
+        "situation": "riverbike",
+        "card": "riverbike",
+        "vocab": ["Ttareungi"]
+      },
+      {
+        "id": "gangnam-ramyeon",
+        "name": "Riverside Ramyeon Machine",
+        "anchor": [0, 24],
+        "landmark": "kiosk",
+        "prompt": "Cook ramyeon by the water",
+        "dialogue": "gangnam-ramyeon",
+        "card": "ramyeon",
+        "vocab": ["chimaek"]
+      },
+      {
+        "id": "gangnam-banpo",
+        "name": "Banpo Moonlight Rainbow Fountain",
+        "anchor": [6, -30],
+        "landmark": "banpoFountain",
+        "prompt": "Wait for the fountain show",
+        "situation": "banphoto",
+        "card": "banpo"
+      },
+      {
+        "id": "gangnam-cruise",
+        "name": "Han River Night Cruise",
+        "anchor": [30, 22],
+        "landmark": "kiosk",
+        "prompt": "Board the night cruise",
+        "dialogue": "gangnam-cruise",
+        "card": "cruise"
+      }
+    ],
+    "npcs": [
+      {
+        "id": "gn-cyclist",
+        "palette": { "body": "#2f7df0", "hair": "#1e1e2c", "pants": "#2a2f3a" },
+        "spawn": [-26, -16],
+        "wander": 5,
+        "dialogue": "gn-cyclist"
+      },
+      {
+        "id": "gn-picnicker",
+        "palette": { "body": "#ffce4a", "hair": "#2b211c", "pants": "#37474f" },
+        "spawn": [4, 20],
+        "wander": 3,
+        "dialogue": "gn-picnicker"
+      },
+      {
+        "id": "gn-shopper",
+        "palette": { "body": "#e85a9b", "hair": "#26222e", "pants": "#3a3f5c" },
+        "spawn": [-22, 4],
+        "wander": 4,
+        "dialogue": "gn-shopper"
+      }
+    ]
+  },
+  "dialogue": {
+    "gangnam-garosugil": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Boutique Owner",
+          "text": "This is Garosu-gil — the name literally means 'tree-lined street'. The ginkgo trees down the middle turn gold every October. Out for the shops or the trees?",
+          "choices": [
+            { "label": "The shops, of course", "to": "n2" },
+            { "label": "The trees and a coffee", "to": "n3" }
+          ]
+        },
+        "n2": {
+          "speaker": "Boutique Owner",
+          "text": "Then stroll slowly. This was where independent designers and one-off boutiques set up before the big brands moved in. The little alleys off the main road — we call them 'Serosu-gil' — still hide the best finds.",
+          "to": "n4"
+        },
+        "n3": {
+          "speaker": "Boutique Owner",
+          "text": "Smart. Grab a window seat in one of the cafes and just watch the street. In autumn the whole avenue glows yellow — it's one of Seoul's prettiest walks.",
+          "to": "n4"
+        },
+        "n4": {
+          "speaker": "Boutique Owner",
+          "text": "Take your time and look up at the trees as much as the shop windows. That's the real Garosu-gil. Enjoy!",
+          "end": true
+        }
+      }
+    },
+    "gangnam-coex": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Plaza Guide",
+          "text": "Look up at that giant curved screen on the SM Town building — that's the COEX media facade. A huge wave crashes against the glass like the whole wall just became an aquarium.",
+          "choices": [
+            { "label": "How is it doing that?", "to": "n2" },
+            { "label": "What else is around here?", "to": "n3" }
+          ]
+        },
+        "n2": {
+          "speaker": "Plaza Guide",
+          "text": "It's an anamorphic illusion — the artwork is painted to the curve of the screen, so from the right spot on the plaza the water looks truly 3D. The 'Wave' clip went viral worldwide back in 2020.",
+          "to": "n4"
+        },
+        "n3": {
+          "speaker": "Plaza Guide",
+          "text": "Below us is COEX Mall, one of Asia's biggest underground malls — and Starfield Library inside it, with two-story walls of books. Easy to lose an afternoon down there.",
+          "to": "n4"
+        },
+        "n4": {
+          "speaker": "Plaza Guide",
+          "text": "Best viewing is after dark when the screen really pops. Stand back on the plaza, look up, and wait for the wave to roll. Worth it.",
+          "end": true
+        }
+      }
+    },
+    "gangnam-riverbike": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Bike Rider",
+          "text": "Heading down to the river? Grab one of these mint-green bikes — they're Ttareungi, Seoul's public share bikes. Unlock one with the app and the riverside path is yours.",
+          "choices": [
+            { "label": "Let's ride!", "to": "n2" },
+            { "label": "How much does it cost?", "to": "n3" }
+          ]
+        },
+        "n2": {
+          "speaker": "Bike Rider",
+          "text": "Daebak! Sunset is the time to do it — the path runs flat along the Han all the way, golden light on the water the whole ride. Just stay in the bike lane.",
+          "to": "n4"
+        },
+        "n3": {
+          "speaker": "Bike Rider",
+          "text": "Cheap — a short pass is barely the price of a coffee, and there are docking stations all along the river so you drop it wherever you stop.",
+          "to": "n4"
+        },
+        "n4": {
+          "speaker": "Bike Rider",
+          "text": "Take it easy, no rush. Roll along, watch the sun go down behind the bridges. That's the whole point. Have fun!",
+          "end": true
+        }
+      }
+    },
+    "gangnam-ramyeon": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Park Regular",
+          "text": "First time eating by the river? See that convenience store? It's got a self-serve ramyeon machine. You buy the cup, cook it right there, and eat it on the grass by the water.",
+          "choices": [
+            { "label": "Show me how", "to": "n2" },
+            { "label": "What goes with it?", "to": "n3" }
+          ]
+        },
+        "n2": {
+          "speaker": "Park Regular",
+          "text": "Peel the lid halfway, set the cup in the machine, hit the button for hot water, and wait the three minutes. Grab chopsticks at the counter. That's it — proper Han River dinner.",
+          "to": "n4"
+        },
+        "n3": {
+          "speaker": "Park Regular",
+          "text": "Locals grab fried chicken and a cold beer too — that pairing is chimaek, the river-picnic classic. Ramyeon, chicken, the sunset on the water. Perfect.",
+          "to": "n4"
+        },
+        "n4": {
+          "speaker": "Park Regular",
+          "text": "Find a patch of grass, slurp it while it's hot, and take in the bridges lighting up. This is how Seoul relaxes after work. Mat-itge deuseyo!",
+          "end": true
+        }
+      }
+    },
+    "gangnam-cruise": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Cruise Host",
+          "text": "Welcome aboard the night cruise! We'll glide down the Han past the lit-up bridges. Ever seen the Banpo Bridge fountain from the water?",
+          "choices": [
+            { "label": "Not yet — tell me", "to": "n2" },
+            { "label": "Just here for the view", "to": "n3" }
+          ]
+        },
+        "n2": {
+          "speaker": "Cruise Host",
+          "text": "Then you're in luck. We time the loop to pass Banpo Bridge during the Moonlight Rainbow Fountain — water shoots from the bridge in colored arcs to music. From a boat below, it's magic.",
+          "to": "n4"
+        },
+        "n3": {
+          "speaker": "Cruise Host",
+          "text": "You'll get plenty. The skyline, the bridge lights, the 63 Building glowing gold — the whole city looks different from the river at night.",
+          "to": "n4"
+        },
+        "n4": {
+          "speaker": "Cruise Host",
+          "text": "Head up to the open deck for the breeze and the best photos. Sit back and enjoy the ride — we cast off shortly.",
+          "end": true
+        }
+      }
+    },
+    "gn-cyclist": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Ttareungi Cyclist",
+          "text": "The river path is the best thing in Gangnam, honestly. Flat, scenic, runs for miles. You riding too?",
+          "choices": [
+            { "label": "Thinking about it", "to": "n2" },
+            { "label": "Just walking today", "to": null }
+          ]
+        },
+        "n2": {
+          "speaker": "Ttareungi Cyclist",
+          "text": "Do it. Grab a Ttareungi and head west toward the bridges at sunset. Keep right, ring your bell at the walkers, and you'll have the best evening. Daebak!",
+          "end": true
+        }
+      }
+    },
+    "gn-picnicker": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Park Picnicker",
+          "text": "Pull up some grass! We come every Friday night — ramyeon, chicken, a mat on the riverbank. Best free seats in Seoul.",
+          "choices": [
+            { "label": "What's the move?", "to": "n2" },
+            { "label": "Looks comfy", "to": null }
+          ]
+        },
+        "n2": {
+          "speaker": "Park Picnicker",
+          "text": "Convenience store for cup ramyeon, a fried-chicken delivery to the park, and a spot facing the bridges. They light up after dark. That's a perfect Gangnam night.",
+          "end": true
+        }
+      }
+    },
+    "gn-shopper": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Garosu-gil Shopper",
+          "text": "First time around here? Garosu-gil is the pretty side of Gangnam — designer boutiques under the ginkgo trees. Not as flashy as the big station, much nicer to stroll.",
+          "choices": [
+            { "label": "Where should I go?", "to": "n2" },
+            { "label": "Thanks, I'll wander", "to": null }
+          ]
+        },
+        "n2": {
+          "speaker": "Garosu-gil Shopper",
+          "text": "Walk the main avenue for the trees, then duck into the quiet back alleys for the small shops and cafes. After, head to the river — it's all downhill from here.",
+          "end": true
+        }
+      }
+    }
+  },
+  "cards": {
+    "garosugil": {
+      "spot": "Garosu-gil",
+      "why": "Garosu-gil means 'tree-lined street' in Korean, named for the row of ginkgo trees down its center that turn brilliant gold each autumn, and it grew from a quiet artists' lane into Gangnam's most stylish boutique-and-cafe stretch.",
+      "term": "ginkgo namu",
+      "romanization": "eun-haeng-na-mu",
+      "tip": "Skip the main avenue's big brands and duck into the narrow side alleys locals call 'Serosu-gil' for the independent boutiques and quieter cafes."
+    },
+    "coex": {
+      "spot": "COEX Media Facade",
+      "why": "The giant curved LED screen on the SM Town building at COEX uses an anamorphic illusion — art painted to the screen's curve — so its 'Wave' clip of water crashing against the glass looks genuinely three-dimensional, going viral worldwide in 2020.",
+      "term": "midieo paesadeu",
+      "romanization": "mi-di-eo-pae-sa-deu",
+      "tip": "Watch from the open plaza below after dark when the screen is brightest, and explore the COEX Mall underneath for Starfield Library's two-story walls of books."
+    },
+    "riverbike": {
+      "spot": "Han River Ttareungi Ride",
+      "why": "Ttareungi is Seoul's mint-green public bike-share system, and the flat, dedicated cycle paths running for miles along both banks of the Han River make a sunset ride one of the city's most beloved free pleasures.",
+      "term": "Ttareungi",
+      "romanization": "tta-reung-i",
+      "tip": "Buy a short-term pass in the bike app, unlock any docked Ttareungi, and ride west toward the bridges at golden hour — drop it at any docking station along the river when you stop."
+    },
+    "ramyeon": {
+      "spot": "Riverside Convenience-Store Ramyeon",
+      "why": "Han River convenience stores have self-serve hot-water machines so you can cook a cup of instant ramyeon and eat it on the grass by the water — a cheap, beloved ritual, often paired with fried chicken and beer (chimaek) on a Friday night.",
+      "term": "ramyeon",
+      "romanization": "ra-myeon",
+      "tip": "Buy the cup inside, peel the lid halfway and use the in-store machine for hot water, then grab a riverbank spot facing the bridges as they light up after dark."
+    },
+    "banpo": {
+      "spot": "Banpo Moonlight Rainbow Fountain",
+      "why": "The Banpo Bridge Moonlight Rainbow Fountain is the world's longest bridge fountain, with nozzles along both sides shooting water in colored arcs choreographed to music on spring-to-autumn evenings.",
+      "term": "mujigae bunsu",
+      "romanization": "mu-ji-gae-bun-su",
+      "tip": "Shows run several times a night from spring through autumn — check the schedule and watch from Banpo Hangang Park or a river cruise for the best angle on the colored water."
+    },
+    "cruise": {
+      "spot": "Han River Night Cruise",
+      "why": "Evening cruises glide along the Han past the illuminated bridges and skyline, and the loop is timed so you can watch the Banpo Bridge fountain light up the water from below — the city looks entirely different from the river at night.",
+      "term": "yuramseon",
+      "romanization": "yu-ram-seon",
+      "tip": "Take a night sailing for the lit-up bridges and skyline, and head to the open upper deck for the breeze and the clearest view of the Banpo fountain show."
+    }
+  }
+}

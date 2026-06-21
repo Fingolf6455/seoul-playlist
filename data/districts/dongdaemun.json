@@ -1,0 +1,221 @@
+{
+  "district": {
+    "id": "dongdaemun",
+    "name": "Dongdaemun",
+    "line": "#00a84d",
+    "palette": {
+      "day": { "sky": "#cce0f5", "fog": "#d8e6f2", "ground": "#a9a6a8" },
+      "night": { "sky": "#0b1026", "fog": "#0b1026", "ground": "#1a1b24" }
+    },
+    "spawn": [0, 30],
+    "bounds": { "minX": -40, "maxX": 40, "minZ": -40, "maxZ": 40 },
+    "spots": [
+      {
+        "id": "dongdaemun-ddp",
+        "name": "DDP — Dongdaemun Design Plaza",
+        "anchor": [-24, -18],
+        "landmark": "ddp",
+        "prompt": "Wander the glowing plaza",
+        "dialogue": "dongdaemun-ddp",
+        "card": "ddp"
+      },
+      {
+        "id": "dongdaemun-fashion",
+        "name": "All-Night Fashion Malls",
+        "anchor": [22, -22],
+        "landmark": "kiosk",
+        "prompt": "Browse the fashion towers",
+        "dialogue": "dongdaemun-fashion",
+        "card": "fashion"
+      },
+      {
+        "id": "dongdaemun-pojangmacha",
+        "name": "Pojangmacha Street Food",
+        "anchor": [-20, 16],
+        "landmark": "kiosk",
+        "prompt": "Duck under the tent flap",
+        "situation": "pojangmacha",
+        "card": "pojangmacha",
+        "vocab": ["pojangmacha", "gim-tteok-sun"]
+      },
+      {
+        "id": "dongdaemun-dakhanmari",
+        "name": "Dakhanmari Chicken-Noodle Alley",
+        "anchor": [26, 14],
+        "landmark": "kiosk",
+        "prompt": "Find a seat in the alley",
+        "dialogue": "dongdaemun-dakhanmari",
+        "card": "dakhanmari"
+      }
+    ],
+    "npcs": [
+      {
+        "id": "dd-fashion-buyer",
+        "palette": { "body": "#e85d75", "hair": "#1d1d2b", "pants": "#2c2f45" },
+        "spawn": [16, -14],
+        "wander": 4,
+        "dialogue": "dd-fashion-buyer"
+      },
+      {
+        "id": "dd-cart-ajumma",
+        "palette": { "body": "#f2a65a", "hair": "#221d22", "pants": "#3a2f2a" },
+        "spawn": [-14, 10],
+        "wander": 3,
+        "dialogue": "dd-cart-ajumma"
+      },
+      {
+        "id": "dd-night-owl",
+        "palette": { "body": "#4f6fb5", "hair": "#15151f", "pants": "#23283a" },
+        "spawn": [6, -2],
+        "wander": 4,
+        "dialogue": "dd-night-owl"
+      }
+    ]
+  },
+  "dialogue": {
+    "dongdaemun-ddp": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Design Student",
+          "text": "Wild, isn't it? This silvery spaceship is the DDP — Dongdaemun Design Plaza, by the architect Zaha Hadid. Not a single straight line in the whole building.",
+          "choices": [
+            { "label": "How was it built?", "to": "n2" },
+            { "label": "What's there to see?", "to": "n3" }
+          ]
+        },
+        "n2": {
+          "speaker": "Design Student",
+          "text": "Over forty thousand aluminium panels, every one a different shape. They call the style 'neofuturism'. By day it's matte silver; after dark the curves light up.",
+          "to": "n4"
+        },
+        "n3": {
+          "speaker": "Design Student",
+          "text": "Design fairs, fashion shows, a late-night market on the steps. Out back is the LED rose garden — thousands of glowing roses that switch on at dusk.",
+          "to": "n4"
+        },
+        "n4": {
+          "speaker": "Design Student",
+          "text": "Come back when the sky goes dark — that's when the whole plaza really turns on. Worth the wait, I promise.",
+          "end": true
+        }
+      }
+    },
+    "dongdaemun-fashion": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Mall Floor Staff",
+          "text": "Eoseo oseyo! These towers — Doota, Migliore, Hello apM — they don't really close. Retail upstairs, wholesale in the basement, going strong past dawn.",
+          "choices": [
+            { "label": "Why open all night?", "to": "n2" },
+            { "label": "Any shopping tips?", "to": "n3" }
+          ]
+        },
+        "n2": {
+          "speaker": "Mall Floor Staff",
+          "text": "This is Korea's fashion engine. Shop owners from all over come at 2 or 3am to buy stock for their own stores, so the wholesale floors keep the lights on until sunrise.",
+          "to": "n4"
+        },
+        "n3": {
+          "speaker": "Mall Floor Staff",
+          "text": "Prices are already low, but you can still ask for a 'service' discount, especially if you buy a few pieces. Cash gets you the friendliest number.",
+          "to": "n4"
+        },
+        "n4": {
+          "speaker": "Mall Floor Staff",
+          "text": "Grab a coffee, pace yourself — there are hundreds of stalls. When your feet give out, the pojangmacha carts outside are right there. Happy hunting!",
+          "end": true
+        }
+      }
+    },
+    "dongdaemun-dakhanmari": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Alley Owner",
+          "text": "Welcome to Dakhanmari Alley! One name, one dish: dak-han-mari — literally 'one whole chicken' simmering in a clear broth right on your table.",
+          "choices": [
+            { "label": "How do I eat it?", "to": "n2" },
+            { "label": "What's in the broth?", "to": "n3" }
+          ]
+        },
+        "n2": {
+          "speaker": "Alley Owner",
+          "text": "Let it bubble, then snip the chicken with scissors and dip each piece in the soy-mustard-vinegar sauce you mix yourself. Save the broth — we drop in kalguksu noodles at the end.",
+          "to": "n4"
+        },
+        "n3": {
+          "speaker": "Alley Owner",
+          "text": "Just chicken, garlic, leeks and rice cakes — barely any seasoning, so the soup stays milky and clean. This little lane near the gate has cooked it this way for over fifty years.",
+          "to": "n4"
+        },
+        "n4": {
+          "speaker": "Alley Owner",
+          "text": "Bring a friend — one chicken feeds two or three. Slurp the noodles last, while the broth is richest. Masitge deuseyo — eat well!",
+          "end": true
+        }
+      }
+    },
+    "dd-fashion-buyer": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Wholesale Buyer",
+          "text": "Stocking my shop before sunrise — that's Dongdaemun. I'll fill two suitcases tonight and be selling it in Busan by the weekend.",
+          "end": true
+        }
+      }
+    },
+    "dd-cart-ajumma": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Cart Ajumma",
+          "text": "Cold out, isn't it? Sit at my pojangmacha — tteokbokki to warm you, a stick of eomuk, and the hot broth's free. Eat, eat!",
+          "end": true
+        }
+      }
+    },
+    "dd-night-owl": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Night Owl",
+          "text": "Best thing about this neighbourhood? Nothing sleeps. Shop till 4am, eat dakhanmari, watch the DDP glow — then catch the first subway home.",
+          "end": true
+        }
+      }
+    }
+  },
+  "cards": {
+    "ddp": {
+      "spot": "Dongdaemun Design Plaza",
+      "why": "The DDP is Zaha Hadid's flowing, silver, curve-only landmark — Seoul's hub for design fairs and fashion shows — and after dark its facade and the LED rose garden behind it light up the whole plaza.",
+      "term": "Dongdaemun",
+      "romanization": "dong-dae-mun",
+      "tip": "Come at night for the lit-up curves and the glowing LED roses out back, then browse the night market that pops up on the building's steps."
+    },
+    "fashion": {
+      "spot": "All-Night Fashion Malls",
+      "why": "Dongdaemun is Korea's wholesale fashion engine, where towers like Doota and Migliore keep their lights on past dawn so shop owners can buy stock in the small hours and tourists can shop whenever they like.",
+      "term": "syoping",
+      "romanization": "syo-ping",
+      "tip": "Browse retail floors in the evening but expect the wholesale basements to peak after midnight — pay cash and you can often haggle a small 'service' discount."
+    },
+    "pojangmacha": {
+      "spot": "Pojangmacha Street Food",
+      "why": "A pojangmacha is a tented street cart that comes alive at night, where you perch on a stool for cheap snacks and soju — most famously the gim-tteok-sun trio of gimbap, tteokbokki and sundae.",
+      "term": "pojangmacha",
+      "romanization": "po-jang-ma-cha",
+      "tip": "Order the gim-tteok-sun combo to taste all three at once, and dip the gimbap and sundae straight into the spicy tteokbokki sauce like the locals do."
+    },
+    "dakhanmari": {
+      "spot": "Dakhanmari Chicken-Noodle Alley",
+      "why": "Tucked in an alley near the old East Gate, Dongdaemun's dakhanmari restaurants have for decades served a whole chicken simmered in a clean, milky broth that you snip at the table and finish with kalguksu noodles.",
+      "term": "dakhanmari",
+      "romanization": "dak-han-ma-ri",
+      "tip": "Mix your own dipping sauce from the soy, vinegar and mustard on the table, and ask them to add kalguksu noodles to the leftover broth at the very end."
+    }
+  }
+}

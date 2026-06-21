@@ -1,0 +1,30 @@
+{
+  "hub": "gwanghwamun",
+  "vocab": [
+    { "term": "daebak", "romanization": "dae-bak", "meaning": "awesome / jackpot — an exclamation of amazement" },
+    { "term": "makgeolli", "romanization": "mak-geol-li", "meaning": "milky, lightly sparkling rice wine, often served in a kettle" },
+    { "term": "soju", "romanization": "so-ju", "meaning": "clear distilled spirit, Korea's most popular liquor" },
+    { "term": "chimaek", "romanization": "chi-maek", "meaning": "fried chicken + beer (chicken + maekju), the classic pairing" },
+    { "term": "hanok", "romanization": "ha-nok", "meaning": "traditional Korean house with tiled roof and ondol floor heating" },
+    { "term": "hanbok", "romanization": "han-bok", "meaning": "traditional Korean dress; rent one for free palace entry" },
+    { "term": "dancheong", "romanization": "dan-cheong", "meaning": "the five-color painted patterns on palace eaves and temple beams" },
+    { "term": "jjimjilbang", "romanization": "jjim-jil-bang", "meaning": "Korean bathhouse and sauna spa, open around the clock" },
+    { "term": "noraebang", "romanization": "no-rae-bang", "meaning": "private karaoke 'song room' rented by the hour" },
+    { "term": "pojangmacha", "romanization": "po-jang-ma-cha", "meaning": "tented street-food cart serving snacks and drinks at night" },
+    { "term": "bulgeum", "romanization": "bul-geum", "meaning": "'fiery Friday' — going out hard on a Friday night" },
+    { "term": "mukbang", "romanization": "muk-bang", "meaning": "an 'eating broadcast' where a host eats large amounts on camera" },
+    { "term": "samgyeopsal", "romanization": "sam-gyeop-sal", "meaning": "grilled pork belly, cooked at the table and wrapped in lettuce" },
+    { "term": "gim-tteok-sun", "romanization": "gim-tteok-sun", "meaning": "a street-food trio of gimbap, tteokbokki and sundae" },
+    { "term": "T-money", "romanization": "ti-mo-ni", "meaning": "rechargeable transit card for subway, bus and convenience stores" },
+    { "term": "Ttareungi", "romanization": "tta-reung-i", "meaning": "Seoul's public bike-share system for riding along the Han River" },
+    { "term": "ondol", "romanization": "on-dol", "meaning": "traditional under-floor heating that warms a room from below" }
+  ],
+  "tips": [
+    { "title": "Free public WiFi", "text": "Look for free public WiFi across Seoul's subway stations, buses and busy streets — connect to the official 'Seoul' networks to stay online for free." },
+    { "title": "Oasis tumbler refill", "text": "Bring a reusable tumbler and refill your water for free at Seoul's public 'Arisu' and Oasis refill points instead of buying bottles." },
+    { "title": "Ansimi safe-return", "text": "Walking home late? Seoul's Ansimi safe-return service lets you share your route so the city's safe-return scouts and CCTV network can keep an eye out until you're home." },
+    { "title": "Transit transfer discounts", "text": "Tap your T-money card on every leg of a trip — transfers between subway and bus within 30 minutes are discounted or free, so you only pay once for a chained journey." },
+    { "title": "Culture Day = free palace entry", "text": "On the last Wednesday of each month — Korea's Culture Day — the royal palaces like Gyeongbokgung open their gates for free (and renting a hanbok gets you in free any day)." },
+    { "title": "Last-train times", "text": "Seoul's subway stops running around midnight, so check the last-train time for your line before a late night — otherwise it's a night bus or a taxi home." }
+  ]
+}

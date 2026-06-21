@@ -1,0 +1,2015 @@
+{
+  "hub": "gwanghwamun",
+  "districts": [
+    {
+      "id": "gwanghwamun",
+      "name": "Gwanghwamun",
+      "line": "#ef7c1c",
+      "palette": {
+        "day": {
+          "sky": "#bfe6ff",
+          "fog": "#d6ecff",
+          "ground": "#b7a98a"
+        },
+        "night": {
+          "sky": "#0b1026",
+          "fog": "#0b1026",
+          "ground": "#23202c"
+        }
+      },
+      "spawn": [
+        0,
+        8
+      ],
+      "bounds": {
+        "minX": -40,
+        "maxX": 40,
+        "minZ": -40,
+        "maxZ": 40
+      },
+      "spots": [
+        {
+          "id": "gwanghwamun-cu",
+          "name": "CU Convenience Store",
+          "anchor": [
+            9,
+            2
+          ],
+          "landmark": "kiosk",
+          "prompt": "Buy a T-money card",
+          "situation": "tmoney",
+          "card": "tmoney"
+        },
+        {
+          "id": "gwanghwamun-makgeolli",
+          "name": "Insadong Makgeolli Pub",
+          "anchor": [
+            -15,
+            -1
+          ],
+          "landmark": "kiosk",
+          "prompt": "Pull up a stool",
+          "dialogue": "gwanghwamun-makgeolli",
+          "card": "makgeolli",
+          "vocab": [
+            "makgeolli"
+          ]
+        },
+        {
+          "id": "gwanghwamun-sejong",
+          "name": "King Sejong Statue",
+          "anchor": [
+            0,
+            -13
+          ],
+          "landmark": "sejongStatue",
+          "prompt": "Greet King Sejong",
+          "dialogue": "gwanghwamun-sejong",
+          "card": "sejong"
+        },
+        {
+          "id": "gwanghwamun-yi",
+          "name": "Admiral Yi Sun-sin Statue",
+          "anchor": [
+            15,
+            -25
+          ],
+          "landmark": "yiStatue",
+          "prompt": "Stand before the Admiral",
+          "card": "yi"
+        },
+        {
+          "id": "gwanghwamun-gyeongbokgung",
+          "name": "Gyeongbokgung Palace",
+          "anchor": [
+            -22,
+            -31
+          ],
+          "landmark": "hanok",
+          "prompt": "Enter the palace",
+          "situation": "hanbok",
+          "card": "hanbok"
+        },
+        {
+          "id": "gwanghwamun-cheonggyecheon",
+          "name": "Cheonggyecheon Stream",
+          "anchor": [
+            25,
+            19
+          ],
+          "landmark": "cheonggyecheon",
+          "prompt": "Walk down to the water",
+          "card": "cheonggyecheon"
+        }
+      ],
+      "npcs": [
+        {
+          "id": "gw-haebangchon-guard",
+          "palette": {
+            "body": "#3a6ea5",
+            "hair": "#1a1a2e"
+          },
+          "spawn": [
+            4,
+            -10
+          ],
+          "wander": 3,
+          "dialogue": "gw-guard"
+        },
+        {
+          "id": "gw-tourist",
+          "palette": {
+            "body": "#f4a259",
+            "hair": "#2b2b3a"
+          },
+          "spawn": [
+            -6,
+            4
+          ],
+          "wander": 4,
+          "dialogue": "gw-tourist"
+        },
+        {
+          "id": "gw-halmeoni",
+          "palette": {
+            "body": "#8e7dbe",
+            "hair": "#cfc9d6"
+          },
+          "spawn": [
+            18,
+            12
+          ],
+          "wander": 3,
+          "dialogue": "gw-halmeoni"
+        }
+      ]
+    },
+    {
+      "id": "citycenter",
+      "name": "City Center — Myeongdong / Euljiro / Namdaemun",
+      "line": "#00a4e3",
+      "palette": {
+        "day": {
+          "sky": "#cfe4ff",
+          "fog": "#d6e6f5",
+          "ground": "#b9b3ad"
+        },
+        "night": {
+          "sky": "#0b1026",
+          "fog": "#0b1026",
+          "ground": "#1c1d28"
+        }
+      },
+      "spawn": [
+        0,
+        30
+      ],
+      "bounds": {
+        "minX": -40,
+        "maxX": 40,
+        "minZ": -40,
+        "maxZ": 40
+      },
+      "spots": [
+        {
+          "id": "citycenter-kbeauty",
+          "name": "Myeongdong K-Beauty Street",
+          "anchor": [
+            -26,
+            10
+          ],
+          "landmark": "beautyStore",
+          "prompt": "Browse the K-beauty street",
+          "dialogue": "citycenter-kbeauty",
+          "card": "kbeauty"
+        },
+        {
+          "id": "citycenter-gyoja",
+          "name": "Myeongdong Gyoja (since 1966)",
+          "anchor": [
+            14,
+            18
+          ],
+          "landmark": "kiosk",
+          "prompt": "Line up for kalguksu",
+          "card": "gyoja"
+        },
+        {
+          "id": "citycenter-nanta",
+          "name": "Nanta Cooking-Drum Show",
+          "anchor": [
+            30,
+            -4
+          ],
+          "landmark": "kiosk",
+          "prompt": "Catch the Nanta show",
+          "card": "nanta"
+        },
+        {
+          "id": "citycenter-deoksugung",
+          "name": "Deoksugung Evening Stroll",
+          "anchor": [
+            -30,
+            -16
+          ],
+          "landmark": "deoksugung",
+          "prompt": "Stroll the palace wall",
+          "card": "deoksugung"
+        },
+        {
+          "id": "citycenter-ntower",
+          "name": "N Seoul Tower & Love Locks",
+          "anchor": [
+            4,
+            -32
+          ],
+          "landmark": "nTower",
+          "prompt": "Ride up to the tower",
+          "card": "ntower"
+        },
+        {
+          "id": "citycenter-nogari",
+          "name": "Euljiro Nogari Alley",
+          "anchor": [
+            26,
+            32
+          ],
+          "landmark": "kiosk",
+          "prompt": "Pull up a plastic stool",
+          "dialogue": "citycenter-nogari",
+          "card": "nogari",
+          "vocab": [
+            "soju",
+            "chimaek"
+          ]
+        }
+      ],
+      "npcs": [
+        {
+          "id": "cc-shopper",
+          "palette": {
+            "body": "#ff6f91",
+            "hair": "#2b2b3a",
+            "pants": "#3a3f5c"
+          },
+          "spawn": [
+            -20,
+            6
+          ],
+          "wander": 4,
+          "dialogue": "citycenter-shopper"
+        },
+        {
+          "id": "cc-ajumma",
+          "palette": {
+            "body": "#5aa9e6",
+            "hair": "#1f1f2e",
+            "pants": "#37474f"
+          },
+          "spawn": [
+            10,
+            22
+          ],
+          "wander": 3,
+          "dialogue": "citycenter-ajumma"
+        },
+        {
+          "id": "cc-officeworker",
+          "palette": {
+            "body": "#26323a",
+            "hair": "#15151f",
+            "pants": "#1e2730"
+          },
+          "spawn": [
+            22,
+            28
+          ],
+          "wander": 4,
+          "dialogue": "citycenter-officeworker"
+        }
+      ]
+    },
+    {
+      "id": "hongdae",
+      "name": "Hongdae",
+      "line": "#00a84d",
+      "palette": {
+        "day": {
+          "sky": "#bfe6ff",
+          "fog": "#d2ecff",
+          "ground": "#9ccf7e"
+        },
+        "night": {
+          "sky": "#0b1026",
+          "fog": "#0b1026",
+          "ground": "#243018"
+        }
+      },
+      "spawn": [
+        0,
+        8
+      ],
+      "bounds": {
+        "minX": -40,
+        "maxX": 40,
+        "minZ": -40,
+        "maxZ": 40
+      },
+      "spots": [
+        {
+          "id": "hongdae-busking",
+          "name": "Busking Street",
+          "anchor": [
+            -22,
+            -12
+          ],
+          "landmark": "hongdaeStage",
+          "prompt": "Join the crowd",
+          "dialogue": "hongdae-busk",
+          "situation": "busking",
+          "card": "busking",
+          "vocab": [
+            "daebak"
+          ]
+        },
+        {
+          "id": "hongdae-noraebang",
+          "name": "Noraebang",
+          "anchor": [
+            20,
+            -14
+          ],
+          "landmark": "kiosk",
+          "prompt": "Grab the mic",
+          "dialogue": "hongdae-noraebang",
+          "situation": "noraebang",
+          "card": "noraebang",
+          "vocab": [
+            "noraebang"
+          ]
+        },
+        {
+          "id": "hongdae-club",
+          "name": "Dance Club",
+          "anchor": [
+            22,
+            18
+          ],
+          "landmark": "kiosk",
+          "prompt": "Step inside",
+          "dialogue": "hongdae-club",
+          "card": "bulgeum",
+          "vocab": [
+            "bulgeum"
+          ]
+        },
+        {
+          "id": "hongdae-seonyudo",
+          "name": "Seonyudo Eco-Park",
+          "anchor": [
+            -24,
+            20
+          ],
+          "landmark": "kiosk",
+          "prompt": "Cross the bridge",
+          "card": "seonyudo"
+        },
+        {
+          "id": "hongdae-cafestreet",
+          "name": "Café Street",
+          "anchor": [
+            0,
+            -26
+          ],
+          "landmark": "kiosk",
+          "prompt": "Find a table",
+          "dialogue": "hongdae-cafe",
+          "card": "cafestreet"
+        }
+      ],
+      "npcs": [
+        {
+          "id": "hd-busker",
+          "palette": {
+            "body": "#ff5d8f",
+            "hair": "#22223b"
+          },
+          "spawn": [
+            -19,
+            -9
+          ],
+          "wander": 3,
+          "dialogue": "hongdae-busk"
+        },
+        {
+          "id": "hd-student",
+          "palette": {
+            "body": "#5ec5ff",
+            "hair": "#2a2a40"
+          },
+          "spawn": [
+            4,
+            -20
+          ],
+          "wander": 5,
+          "dialogue": "hongdae-student"
+        },
+        {
+          "id": "hd-barista",
+          "palette": {
+            "body": "#c9a227",
+            "hair": "#3a2a2a"
+          },
+          "spawn": [
+            -3,
+            -23
+          ],
+          "wander": 2,
+          "dialogue": "hongdae-cafe"
+        }
+      ]
+    },
+    {
+      "id": "itaewon",
+      "name": "Itaewon",
+      "line": "#cd7c2f",
+      "palette": {
+        "day": {
+          "sky": "#bfe6ff",
+          "fog": "#dde4ee",
+          "ground": "#a89b86"
+        },
+        "night": {
+          "sky": "#0b1026",
+          "fog": "#0b1026",
+          "ground": "#221f29"
+        }
+      },
+      "spawn": [
+        0,
+        10
+      ],
+      "bounds": {
+        "minX": -40,
+        "maxX": 40,
+        "minZ": -40,
+        "maxZ": 40
+      },
+      "spots": [
+        {
+          "id": "itaewon-worldfood",
+          "name": "World Food Street",
+          "anchor": [
+            -14,
+            -2
+          ],
+          "landmark": "kiosk",
+          "prompt": "Stroll the food street",
+          "dialogue": "itaewon-worldfood",
+          "card": "worldfood",
+          "vocab": [
+            "samgyeopsal"
+          ]
+        },
+        {
+          "id": "itaewon-mosque",
+          "name": "Seoul Central Mosque",
+          "anchor": [
+            -20,
+            -28
+          ],
+          "landmark": "mosque",
+          "prompt": "Climb to the mosque",
+          "card": "mosque"
+        },
+        {
+          "id": "itaewon-jazz",
+          "name": "All That Jazz",
+          "anchor": [
+            18,
+            -6
+          ],
+          "landmark": "jazzClub",
+          "prompt": "Step into the jazz club",
+          "card": "jazz"
+        },
+        {
+          "id": "itaewon-jjimjilbang",
+          "name": "Dragon Hill Spa",
+          "anchor": [
+            24,
+            20
+          ],
+          "landmark": "kiosk",
+          "prompt": "Enter the jjimjilbang",
+          "situation": "jjimjilbang",
+          "card": "jjimjilbang",
+          "vocab": [
+            "jjimjilbang",
+            "ondol"
+          ]
+        }
+      ],
+      "npcs": [
+        {
+          "id": "it-kebab-cook",
+          "palette": {
+            "body": "#c1442e",
+            "hair": "#1f1a17"
+          },
+          "spawn": [
+            -11,
+            3
+          ],
+          "wander": 3,
+          "dialogue": "it-kebab-cook"
+        },
+        {
+          "id": "it-expat",
+          "palette": {
+            "body": "#2f8f83",
+            "hair": "#3a2f28"
+          },
+          "spawn": [
+            10,
+            6
+          ],
+          "wander": 4,
+          "dialogue": "it-expat"
+        },
+        {
+          "id": "it-spa-regular",
+          "palette": {
+            "body": "#d98cae",
+            "hair": "#2b2b3a"
+          },
+          "spawn": [
+            20,
+            16
+          ],
+          "wander": 3,
+          "dialogue": "it-spa-regular"
+        }
+      ]
+    },
+    {
+      "id": "dongdaemun",
+      "name": "Dongdaemun",
+      "line": "#00a84d",
+      "palette": {
+        "day": {
+          "sky": "#cce0f5",
+          "fog": "#d8e6f2",
+          "ground": "#a9a6a8"
+        },
+        "night": {
+          "sky": "#0b1026",
+          "fog": "#0b1026",
+          "ground": "#1a1b24"
+        }
+      },
+      "spawn": [
+        0,
+        30
+      ],
+      "bounds": {
+        "minX": -40,
+        "maxX": 40,
+        "minZ": -40,
+        "maxZ": 40
+      },
+      "spots": [
+        {
+          "id": "dongdaemun-ddp",
+          "name": "DDP — Dongdaemun Design Plaza",
+          "anchor": [
+            -24,
+            -18
+          ],
+          "landmark": "ddp",
+          "prompt": "Wander the glowing plaza",
+          "dialogue": "dongdaemun-ddp",
+          "card": "ddp"
+        },
+        {
+          "id": "dongdaemun-fashion",
+          "name": "All-Night Fashion Malls",
+          "anchor": [
+            22,
+            -22
+          ],
+          "landmark": "kiosk",
+          "prompt": "Browse the fashion towers",
+          "dialogue": "dongdaemun-fashion",
+          "card": "fashion"
+        },
+        {
+          "id": "dongdaemun-pojangmacha",
+          "name": "Pojangmacha Street Food",
+          "anchor": [
+            -20,
+            16
+          ],
+          "landmark": "kiosk",
+          "prompt": "Duck under the tent flap",
+          "situation": "pojangmacha",
+          "card": "pojangmacha",
+          "vocab": [
+            "pojangmacha",
+            "gim-tteok-sun"
+          ]
+        },
+        {
+          "id": "dongdaemun-dakhanmari",
+          "name": "Dakhanmari Chicken-Noodle Alley",
+          "anchor": [
+            26,
+            14
+          ],
+          "landmark": "kiosk",
+          "prompt": "Find a seat in the alley",
+          "dialogue": "dongdaemun-dakhanmari",
+          "card": "dakhanmari"
+        }
+      ],
+      "npcs": [
+        {
+          "id": "dd-fashion-buyer",
+          "palette": {
+            "body": "#e85d75",
+            "hair": "#1d1d2b",
+            "pants": "#2c2f45"
+          },
+          "spawn": [
+            16,
+            -14
+          ],
+          "wander": 4,
+          "dialogue": "dd-fashion-buyer"
+        },
+        {
+          "id": "dd-cart-ajumma",
+          "palette": {
+            "body": "#f2a65a",
+            "hair": "#221d22",
+            "pants": "#3a2f2a"
+          },
+          "spawn": [
+            -14,
+            10
+          ],
+          "wander": 3,
+          "dialogue": "dd-cart-ajumma"
+        },
+        {
+          "id": "dd-night-owl",
+          "palette": {
+            "body": "#4f6fb5",
+            "hair": "#15151f",
+            "pants": "#23283a"
+          },
+          "spawn": [
+            6,
+            -2
+          ],
+          "wander": 4,
+          "dialogue": "dd-night-owl"
+        }
+      ]
+    },
+    {
+      "id": "gangnam",
+      "name": "Gangnam + Han River",
+      "line": "#d31145",
+      "palette": {
+        "day": {
+          "sky": "#cfe6ff",
+          "fog": "#dbeaf7",
+          "ground": "#aab2bd"
+        },
+        "night": {
+          "sky": "#0b1026",
+          "fog": "#0b1026",
+          "ground": "#191c26"
+        }
+      },
+      "spawn": [
+        0,
+        12
+      ],
+      "bounds": {
+        "minX": -40,
+        "maxX": 40,
+        "minZ": -40,
+        "maxZ": 40
+      },
+      "spots": [
+        {
+          "id": "gangnam-garosugil",
+          "name": "Garosu-gil Tree-Lined Street",
+          "anchor": [
+            -26,
+            8
+          ],
+          "landmark": "kiosk",
+          "prompt": "Wander the ginkgo street",
+          "dialogue": "gangnam-garosugil",
+          "card": "garosugil"
+        },
+        {
+          "id": "gangnam-coex",
+          "name": "COEX 3D Media Facade",
+          "anchor": [
+            24,
+            -6
+          ],
+          "landmark": "coexFacade",
+          "prompt": "Watch the giant wave",
+          "dialogue": "gangnam-coex",
+          "card": "coex"
+        },
+        {
+          "id": "gangnam-riverbike",
+          "name": "Ttareungi Sunset Ride",
+          "anchor": [
+            -30,
+            -20
+          ],
+          "landmark": "kiosk",
+          "prompt": "Grab a Ttareungi bike",
+          "dialogue": "gangnam-riverbike",
+          "situation": "riverbike",
+          "card": "riverbike",
+          "vocab": [
+            "Ttareungi"
+          ]
+        },
+        {
+          "id": "gangnam-ramyeon",
+          "name": "Riverside Ramyeon Machine",
+          "anchor": [
+            0,
+            24
+          ],
+          "landmark": "kiosk",
+          "prompt": "Cook ramyeon by the water",
+          "dialogue": "gangnam-ramyeon",
+          "card": "ramyeon",
+          "vocab": [
+            "chimaek"
+          ]
+        },
+        {
+          "id": "gangnam-banpo",
+          "name": "Banpo Moonlight Rainbow Fountain",
+          "anchor": [
+            6,
+            -30
+          ],
+          "landmark": "banpoFountain",
+          "prompt": "Wait for the fountain show",
+          "situation": "banphoto",
+          "card": "banpo"
+        },
+        {
+          "id": "gangnam-cruise",
+          "name": "Han River Night Cruise",
+          "anchor": [
+            30,
+            22
+          ],
+          "landmark": "kiosk",
+          "prompt": "Board the night cruise",
+          "dialogue": "gangnam-cruise",
+          "card": "cruise"
+        }
+      ],
+      "npcs": [
+        {
+          "id": "gn-cyclist",
+          "palette": {
+            "body": "#2f7df0",
+            "hair": "#1e1e2c",
+            "pants": "#2a2f3a"
+          },
+          "spawn": [
+            -26,
+            -16
+          ],
+          "wander": 5,
+          "dialogue": "gn-cyclist"
+        },
+        {
+          "id": "gn-picnicker",
+          "palette": {
+            "body": "#ffce4a",
+            "hair": "#2b211c",
+            "pants": "#37474f"
+          },
+          "spawn": [
+            4,
+            20
+          ],
+          "wander": 3,
+          "dialogue": "gn-picnicker"
+        },
+        {
+          "id": "gn-shopper",
+          "palette": {
+            "body": "#e85a9b",
+            "hair": "#26222e",
+            "pants": "#3a3f5c"
+          },
+          "spawn": [
+            -22,
+            4
+          ],
+          "wander": 4,
+          "dialogue": "gn-shopper"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "gwanghwamun-makgeolli": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Pub Ajumma",
+          "text": "Anjuseyo, sit, sit! It's raining — and rainy days are made for makgeolli and a hot pajeon pancake. Kettle or bottle?",
+          "choices": [
+            {
+              "label": "A kettle to share",
+              "to": "n2"
+            },
+            {
+              "label": "What is makgeolli?",
+              "to": "n3"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "Pub Ajumma",
+          "text": "Good choice. Stir the kettle first — the rice settles at the bottom. Now pour for me, and I'll pour for you. Never fill your own cup, that's our way.",
+          "to": "n4"
+        },
+        "n3": {
+          "speaker": "Pub Ajumma",
+          "text": "Milky rice wine, lightly fizzy, only about six percent. Farmers have drunk it for centuries. Sweet, sour, a little cloudy — like Seoul in the rain.",
+          "to": "n4"
+        },
+        "n4": {
+          "speaker": "Pub Ajumma",
+          "text": "Geonbae! Bottoms up. Now eat some pajeon before the next pour — that's the rule. Welcome to Insadong.",
+          "end": true
+        }
+      }
+    },
+    "gwanghwamun-sejong": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Guide",
+          "text": "That golden seated king is Sejong the Great. In 1443 he gave Korea its own alphabet, Hangeul, so even farmers could read and write.",
+          "choices": [
+            {
+              "label": "Why a new alphabet?",
+              "to": "n2"
+            },
+            {
+              "label": "What's at his feet?",
+              "to": "n3"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "Guide",
+          "text": "Before Hangeul, Koreans wrote with Chinese characters — years of study, only for the elite. Sejong wrote that a wise man could learn his letters in a morning, a fool in ten days.",
+          "to": "n4"
+        },
+        "n3": {
+          "speaker": "Guide",
+          "text": "A celestial globe, a sundial and a rain gauge — inventions from his reign. Behind him, stairs lead down to a little museum about Hangeul. Free to enter.",
+          "to": "n4"
+        },
+        "n4": {
+          "speaker": "Guide",
+          "text": "Look past him: the boulevard runs straight to Gwanghwamun Gate and the palace. King and gate, lined up on purpose. Enjoy the plaza.",
+          "end": true
+        }
+      }
+    },
+    "gw-guard": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Gate Sentry",
+          "text": "Welcome to Gwanghwamun Plaza, the heart of Seoul. Palace to the north, statues down the middle, a stream to the east. New here?",
+          "choices": [
+            {
+              "label": "Where do I start?",
+              "to": "n2"
+            },
+            {
+              "label": "Just looking around",
+              "to": null
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "Gate Sentry",
+          "text": "Grab a T-money card at the CU store first — you'll need it for everything. Then the whole city opens up by subway. Off you go.",
+          "end": true
+        }
+      }
+    },
+    "gw-tourist": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Fellow Traveler",
+          "text": "Did you catch the changing of the royal guard at the palace gate? Drums, flags, the works — they do it on the hour through the day.",
+          "choices": [
+            {
+              "label": "I'll go watch",
+              "to": "n2"
+            },
+            {
+              "label": "Maybe later",
+              "to": null
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "Fellow Traveler",
+          "text": "Daebak, you'll love it. Rent a hanbok nearby and you get into the palace free — and the photos are unreal. See you in there!",
+          "end": true
+        }
+      }
+    },
+    "gw-halmeoni": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Halmeoni",
+          "text": "Aigoo, sit a moment by the stream, dear. Cheonggyecheon was a covered-over highway once. Now look — clean water right through downtown.",
+          "choices": [
+            {
+              "label": "It's beautiful",
+              "to": "n2"
+            },
+            {
+              "label": "Thank you, halmeoni",
+              "to": null
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "Halmeoni",
+          "text": "Come back after dark — they light it all up, and lovers walk the stepping-stones. Mind your step on the rocks. Be well.",
+          "end": true
+        }
+      }
+    },
+    "citycenter-kbeauty": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Shop Clerk",
+          "text": "Eoseo oseyo! Welcome! First time on Myeongdong's beauty street?",
+          "choices": [
+            {
+              "label": "Yes — where do I start?",
+              "to": "n2"
+            },
+            {
+              "label": "Just looking, thanks",
+              "to": "n3"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "Shop Clerk",
+          "text": "Take the free samples — every store hands them out. Try a sheet mask before you buy a whole box.",
+          "to": "n4"
+        },
+        "n3": {
+          "speaker": "Shop Clerk",
+          "text": "Of course! Look out for '1+1' signs — buy one, get one free is everywhere here.",
+          "to": "n4"
+        },
+        "n4": {
+          "speaker": "Shop Clerk",
+          "text": "Bring your passport — most shops give instant tax refunds for tourists. Enjoy Myeongdong!",
+          "end": true
+        }
+      }
+    },
+    "citycenter-nogari": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Alley Regular",
+          "text": "Pull up a stool! This is Nogari Alley — Euljiro's old printing district turns into one big open-air pub at night.",
+          "choices": [
+            {
+              "label": "What do I order?",
+              "to": "n2"
+            },
+            {
+              "label": "What's 'nogari'?",
+              "to": "n3"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "Alley Regular",
+          "text": "A frosty draft beer and dried pollack to gnaw on. Pair beer and chicken and you've got chimaek — pure bliss.",
+          "to": "n4"
+        },
+        "n3": {
+          "speaker": "Alley Regular",
+          "text": "Nogari is dried baby pollack — chewy, salty, the perfect thing to chew between sips. Some folks chase it with soju too.",
+          "to": "n4"
+        },
+        "n4": {
+          "speaker": "Alley Regular",
+          "text": "Geonbae! Stools spill into the street once the offices empty out — that's the real Euljiro.",
+          "end": true
+        }
+      }
+    },
+    "citycenter-shopper": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Shopper",
+          "text": "The street food carts get going around dusk — the egg bread and tornado potatoes are daebak!",
+          "end": true
+        }
+      }
+    },
+    "citycenter-ajumma": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Ajumma",
+          "text": "Hungry? The Gyoja place has been making the same kalguksu since 1966. Worth the line, I promise.",
+          "end": true
+        }
+      }
+    },
+    "citycenter-officeworker": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Office Worker",
+          "text": "Work's done — heading to Euljiro for a cold one. It's bulgeum, after all!",
+          "end": true
+        }
+      }
+    },
+    "hongdae-busk": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Busker",
+          "text": "Hey, you feel that beat? Hongdae's whole street is our stage tonight.",
+          "choices": [
+            {
+              "label": "Let's go!",
+              "to": "n2"
+            },
+            {
+              "label": "Just passing through",
+              "to": null
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "Busker",
+          "text": "Daebak! Indie bands, B-boys, the works — every weekend, totally free. Clap on the beat with me!",
+          "end": true
+        }
+      }
+    },
+    "hongdae-noraebang": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Owner",
+          "text": "Looking for a song room? We've got private booths by the hour — sing as loud as you want.",
+          "choices": [
+            {
+              "label": "Sign me up",
+              "to": "n2"
+            },
+            {
+              "label": "I can't sing",
+              "to": "n3"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "Owner",
+          "text": "Perfect. Pick your tambourine, queue your track, and let it rip!",
+          "end": true
+        },
+        "n3": {
+          "speaker": "Owner",
+          "text": "Nobody can in here — that's the point. The booth's private and the score is just for fun.",
+          "to": "n2"
+        }
+      }
+    },
+    "hongdae-club": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Promoter",
+          "text": "It's Friday — bulgeum! The clubs along this street don't really get going till after midnight.",
+          "choices": [
+            {
+              "label": "What's the move?",
+              "to": "n2"
+            },
+            {
+              "label": "Too late for me",
+              "to": null
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "Promoter",
+          "text": "Bar-hop the small live houses first, then dance till the first subway runs again at dawn. That's a real bulgeum.",
+          "end": true
+        }
+      }
+    },
+    "hongdae-cafe": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Barista",
+          "text": "Welcome! This whole lane is cafés — each one a different theme. Need a recommendation?",
+          "choices": [
+            {
+              "label": "Somewhere quiet to study",
+              "to": "n2"
+            },
+            {
+              "label": "Just the prettiest one",
+              "to": "n3"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "Barista",
+          "text": "Then grab a window seat upstairs. Seoul students basically live in cafés — order one drink, stay for hours.",
+          "end": true
+        },
+        "n3": {
+          "speaker": "Barista",
+          "text": "Try the rooftop two doors down — best photos at golden hour. Order an iced americano like everyone here does.",
+          "end": true
+        }
+      }
+    },
+    "hongdae-student": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Student",
+          "text": "First time in Hongdae? It's named after Hongik University — that's why it's all art kids and live music.",
+          "choices": [
+            {
+              "label": "Where should I start?",
+              "to": "n2"
+            },
+            {
+              "label": "Cool, thanks",
+              "to": null
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "Student",
+          "text": "Walk the busking street after dark, hit a café when you crash, then cross over to Seonyudo if you want quiet.",
+          "end": true
+        }
+      }
+    },
+    "itaewon-worldfood": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Food Street Guide",
+          "text": "Welcome to Itaewon's World Food Street. One block has Turkish kebabs, Thai curry, Indian thali, halal grills — more flags than a stadium. This neighborhood grew up beside the old US Army base, so the world moved in.",
+          "choices": [
+            {
+              "label": "Where's the Korean food?",
+              "to": "n2"
+            },
+            {
+              "label": "Why so international?",
+              "to": "n3"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "Food Street Guide",
+          "text": "Right here too. Duck into a grill house for samgyeopsal — fatty pork belly you cook yourself on the table. Wrap a slice in lettuce with garlic and ssamjang, eat it in one bite. That's the Korean way.",
+          "to": "n4"
+        },
+        "n3": {
+          "speaker": "Food Street Guide",
+          "text": "The American garrison sat next door in Yongsan for decades, and traders, soldiers and embassies all clustered here. The base has moved out now, but Itaewon stayed Seoul's most multicultural square mile.",
+          "to": "n4"
+        },
+        "n4": {
+          "speaker": "Food Street Guide",
+          "text": "Walk it slowly and eat in small bites — the joy is tasting six countries in one street. Mat-itge deuseyo. Enjoy your meal.",
+          "end": true
+        }
+      }
+    },
+    "it-kebab-cook": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Kebab Cook",
+          "text": "Fresh doner, my friend! I've carved kebabs on this corner of Itaewon since before half these shops opened. With or without the spicy sauce?",
+          "choices": [
+            {
+              "label": "Load it up, spicy!",
+              "to": "n2"
+            },
+            {
+              "label": "Just looking, thanks",
+              "to": null
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "Kebab Cook",
+          "text": "Daebak, a brave one! Eat it walking — that's the rule here. The mosque's just up the hill if you want halal proper. Afiyet olsun, enjoy!",
+          "end": true
+        }
+      }
+    },
+    "it-expat": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Itaewon Regular",
+          "text": "First time in Itaewon? It's the one corner of Seoul where you'll hear ten languages on one street. People come for the food, stay for the late nights.",
+          "choices": [
+            {
+              "label": "Any tips?",
+              "to": "n2"
+            },
+            {
+              "label": "Just passing through",
+              "to": null
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "Itaewon Regular",
+          "text": "Climb to the mosque for the view, catch live jazz after dark, and if you're worn out, soak it off at the jjimjilbang up by the river. The hill's steep — pace yourself.",
+          "end": true
+        }
+      }
+    },
+    "it-spa-regular": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Spa Regular",
+          "text": "Heading into Dragon Hill? Big place — pools, saunas, the works. First time at a jjimjilbang?",
+          "choices": [
+            {
+              "label": "Yes, what do I do?",
+              "to": "n2"
+            },
+            {
+              "label": "I know the drill",
+              "to": null
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "Spa Regular",
+          "text": "Shower first, then soak. Put on the loose spa clothes for the shared sauna floors. Roll your towel into the little sheep-horn hat — everyone does it. Then just sweat and nap. You'll come out new.",
+          "end": true
+        }
+      }
+    },
+    "dongdaemun-ddp": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Design Student",
+          "text": "Wild, isn't it? This silvery spaceship is the DDP — Dongdaemun Design Plaza, by the architect Zaha Hadid. Not a single straight line in the whole building.",
+          "choices": [
+            {
+              "label": "How was it built?",
+              "to": "n2"
+            },
+            {
+              "label": "What's there to see?",
+              "to": "n3"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "Design Student",
+          "text": "Over forty thousand aluminium panels, every one a different shape. They call the style 'neofuturism'. By day it's matte silver; after dark the curves light up.",
+          "to": "n4"
+        },
+        "n3": {
+          "speaker": "Design Student",
+          "text": "Design fairs, fashion shows, a late-night market on the steps. Out back is the LED rose garden — thousands of glowing roses that switch on at dusk.",
+          "to": "n4"
+        },
+        "n4": {
+          "speaker": "Design Student",
+          "text": "Come back when the sky goes dark — that's when the whole plaza really turns on. Worth the wait, I promise.",
+          "end": true
+        }
+      }
+    },
+    "dongdaemun-fashion": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Mall Floor Staff",
+          "text": "Eoseo oseyo! These towers — Doota, Migliore, Hello apM — they don't really close. Retail upstairs, wholesale in the basement, going strong past dawn.",
+          "choices": [
+            {
+              "label": "Why open all night?",
+              "to": "n2"
+            },
+            {
+              "label": "Any shopping tips?",
+              "to": "n3"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "Mall Floor Staff",
+          "text": "This is Korea's fashion engine. Shop owners from all over come at 2 or 3am to buy stock for their own stores, so the wholesale floors keep the lights on until sunrise.",
+          "to": "n4"
+        },
+        "n3": {
+          "speaker": "Mall Floor Staff",
+          "text": "Prices are already low, but you can still ask for a 'service' discount, especially if you buy a few pieces. Cash gets you the friendliest number.",
+          "to": "n4"
+        },
+        "n4": {
+          "speaker": "Mall Floor Staff",
+          "text": "Grab a coffee, pace yourself — there are hundreds of stalls. When your feet give out, the pojangmacha carts outside are right there. Happy hunting!",
+          "end": true
+        }
+      }
+    },
+    "dongdaemun-dakhanmari": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Alley Owner",
+          "text": "Welcome to Dakhanmari Alley! One name, one dish: dak-han-mari — literally 'one whole chicken' simmering in a clear broth right on your table.",
+          "choices": [
+            {
+              "label": "How do I eat it?",
+              "to": "n2"
+            },
+            {
+              "label": "What's in the broth?",
+              "to": "n3"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "Alley Owner",
+          "text": "Let it bubble, then snip the chicken with scissors and dip each piece in the soy-mustard-vinegar sauce you mix yourself. Save the broth — we drop in kalguksu noodles at the end.",
+          "to": "n4"
+        },
+        "n3": {
+          "speaker": "Alley Owner",
+          "text": "Just chicken, garlic, leeks and rice cakes — barely any seasoning, so the soup stays milky and clean. This little lane near the gate has cooked it this way for over fifty years.",
+          "to": "n4"
+        },
+        "n4": {
+          "speaker": "Alley Owner",
+          "text": "Bring a friend — one chicken feeds two or three. Slurp the noodles last, while the broth is richest. Masitge deuseyo — eat well!",
+          "end": true
+        }
+      }
+    },
+    "dd-fashion-buyer": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Wholesale Buyer",
+          "text": "Stocking my shop before sunrise — that's Dongdaemun. I'll fill two suitcases tonight and be selling it in Busan by the weekend.",
+          "end": true
+        }
+      }
+    },
+    "dd-cart-ajumma": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Cart Ajumma",
+          "text": "Cold out, isn't it? Sit at my pojangmacha — tteokbokki to warm you, a stick of eomuk, and the hot broth's free. Eat, eat!",
+          "end": true
+        }
+      }
+    },
+    "dd-night-owl": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Night Owl",
+          "text": "Best thing about this neighbourhood? Nothing sleeps. Shop till 4am, eat dakhanmari, watch the DDP glow — then catch the first subway home.",
+          "end": true
+        }
+      }
+    },
+    "gangnam-garosugil": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Boutique Owner",
+          "text": "This is Garosu-gil — the name literally means 'tree-lined street'. The ginkgo trees down the middle turn gold every October. Out for the shops or the trees?",
+          "choices": [
+            {
+              "label": "The shops, of course",
+              "to": "n2"
+            },
+            {
+              "label": "The trees and a coffee",
+              "to": "n3"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "Boutique Owner",
+          "text": "Then stroll slowly. This was where independent designers and one-off boutiques set up before the big brands moved in. The little alleys off the main road — we call them 'Serosu-gil' — still hide the best finds.",
+          "to": "n4"
+        },
+        "n3": {
+          "speaker": "Boutique Owner",
+          "text": "Smart. Grab a window seat in one of the cafes and just watch the street. In autumn the whole avenue glows yellow — it's one of Seoul's prettiest walks.",
+          "to": "n4"
+        },
+        "n4": {
+          "speaker": "Boutique Owner",
+          "text": "Take your time and look up at the trees as much as the shop windows. That's the real Garosu-gil. Enjoy!",
+          "end": true
+        }
+      }
+    },
+    "gangnam-coex": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Plaza Guide",
+          "text": "Look up at that giant curved screen on the SM Town building — that's the COEX media facade. A huge wave crashes against the glass like the whole wall just became an aquarium.",
+          "choices": [
+            {
+              "label": "How is it doing that?",
+              "to": "n2"
+            },
+            {
+              "label": "What else is around here?",
+              "to": "n3"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "Plaza Guide",
+          "text": "It's an anamorphic illusion — the artwork is painted to the curve of the screen, so from the right spot on the plaza the water looks truly 3D. The 'Wave' clip went viral worldwide back in 2020.",
+          "to": "n4"
+        },
+        "n3": {
+          "speaker": "Plaza Guide",
+          "text": "Below us is COEX Mall, one of Asia's biggest underground malls — and Starfield Library inside it, with two-story walls of books. Easy to lose an afternoon down there.",
+          "to": "n4"
+        },
+        "n4": {
+          "speaker": "Plaza Guide",
+          "text": "Best viewing is after dark when the screen really pops. Stand back on the plaza, look up, and wait for the wave to roll. Worth it.",
+          "end": true
+        }
+      }
+    },
+    "gangnam-riverbike": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Bike Rider",
+          "text": "Heading down to the river? Grab one of these mint-green bikes — they're Ttareungi, Seoul's public share bikes. Unlock one with the app and the riverside path is yours.",
+          "choices": [
+            {
+              "label": "Let's ride!",
+              "to": "n2"
+            },
+            {
+              "label": "How much does it cost?",
+              "to": "n3"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "Bike Rider",
+          "text": "Daebak! Sunset is the time to do it — the path runs flat along the Han all the way, golden light on the water the whole ride. Just stay in the bike lane.",
+          "to": "n4"
+        },
+        "n3": {
+          "speaker": "Bike Rider",
+          "text": "Cheap — a short pass is barely the price of a coffee, and there are docking stations all along the river so you drop it wherever you stop.",
+          "to": "n4"
+        },
+        "n4": {
+          "speaker": "Bike Rider",
+          "text": "Take it easy, no rush. Roll along, watch the sun go down behind the bridges. That's the whole point. Have fun!",
+          "end": true
+        }
+      }
+    },
+    "gangnam-ramyeon": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Park Regular",
+          "text": "First time eating by the river? See that convenience store? It's got a self-serve ramyeon machine. You buy the cup, cook it right there, and eat it on the grass by the water.",
+          "choices": [
+            {
+              "label": "Show me how",
+              "to": "n2"
+            },
+            {
+              "label": "What goes with it?",
+              "to": "n3"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "Park Regular",
+          "text": "Peel the lid halfway, set the cup in the machine, hit the button for hot water, and wait the three minutes. Grab chopsticks at the counter. That's it — proper Han River dinner.",
+          "to": "n4"
+        },
+        "n3": {
+          "speaker": "Park Regular",
+          "text": "Locals grab fried chicken and a cold beer too — that pairing is chimaek, the river-picnic classic. Ramyeon, chicken, the sunset on the water. Perfect.",
+          "to": "n4"
+        },
+        "n4": {
+          "speaker": "Park Regular",
+          "text": "Find a patch of grass, slurp it while it's hot, and take in the bridges lighting up. This is how Seoul relaxes after work. Mat-itge deuseyo!",
+          "end": true
+        }
+      }
+    },
+    "gangnam-cruise": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Cruise Host",
+          "text": "Welcome aboard the night cruise! We'll glide down the Han past the lit-up bridges. Ever seen the Banpo Bridge fountain from the water?",
+          "choices": [
+            {
+              "label": "Not yet — tell me",
+              "to": "n2"
+            },
+            {
+              "label": "Just here for the view",
+              "to": "n3"
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "Cruise Host",
+          "text": "Then you're in luck. We time the loop to pass Banpo Bridge during the Moonlight Rainbow Fountain — water shoots from the bridge in colored arcs to music. From a boat below, it's magic.",
+          "to": "n4"
+        },
+        "n3": {
+          "speaker": "Cruise Host",
+          "text": "You'll get plenty. The skyline, the bridge lights, the 63 Building glowing gold — the whole city looks different from the river at night.",
+          "to": "n4"
+        },
+        "n4": {
+          "speaker": "Cruise Host",
+          "text": "Head up to the open deck for the breeze and the best photos. Sit back and enjoy the ride — we cast off shortly.",
+          "end": true
+        }
+      }
+    },
+    "gn-cyclist": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Ttareungi Cyclist",
+          "text": "The river path is the best thing in Gangnam, honestly. Flat, scenic, runs for miles. You riding too?",
+          "choices": [
+            {
+              "label": "Thinking about it",
+              "to": "n2"
+            },
+            {
+              "label": "Just walking today",
+              "to": null
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "Ttareungi Cyclist",
+          "text": "Do it. Grab a Ttareungi and head west toward the bridges at sunset. Keep right, ring your bell at the walkers, and you'll have the best evening. Daebak!",
+          "end": true
+        }
+      }
+    },
+    "gn-picnicker": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Park Picnicker",
+          "text": "Pull up some grass! We come every Friday night — ramyeon, chicken, a mat on the riverbank. Best free seats in Seoul.",
+          "choices": [
+            {
+              "label": "What's the move?",
+              "to": "n2"
+            },
+            {
+              "label": "Looks comfy",
+              "to": null
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "Park Picnicker",
+          "text": "Convenience store for cup ramyeon, a fried-chicken delivery to the park, and a spot facing the bridges. They light up after dark. That's a perfect Gangnam night.",
+          "end": true
+        }
+      }
+    },
+    "gn-shopper": {
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "speaker": "Garosu-gil Shopper",
+          "text": "First time around here? Garosu-gil is the pretty side of Gangnam — designer boutiques under the ginkgo trees. Not as flashy as the big station, much nicer to stroll.",
+          "choices": [
+            {
+              "label": "Where should I go?",
+              "to": "n2"
+            },
+            {
+              "label": "Thanks, I'll wander",
+              "to": null
+            }
+          ]
+        },
+        "n2": {
+          "speaker": "Garosu-gil Shopper",
+          "text": "Walk the main avenue for the trees, then duck into the quiet back alleys for the small shops and cafes. After, head to the river — it's all downhill from here.",
+          "end": true
+        }
+      }
+    }
+  },
+  "cards": {
+    "hanbok": {
+      "spot": "Gyeongbokgung Palace",
+      "why": "Gyeongbokgung was the main royal palace of the Joseon dynasty, first built in 1395 and rebuilt after wars and colonial demolition, and anyone wearing hanbok walks through its gates for free.",
+      "term": "hanbok",
+      "romanization": "han-bok",
+      "tip": "Rent a hanbok from a shop near the palace and your entry ticket is waived — it pays for itself and the photos are unforgettable."
+    },
+    "sejong": {
+      "spot": "King Sejong Statue",
+      "why": "Sejong the Great commissioned Hangeul, Korea's phonetic alphabet, in the 1440s so ordinary people could finally read and write instead of only the elite who knew Chinese characters.",
+      "term": "Hangeul",
+      "romanization": "han-geul",
+      "tip": "Duck into the free Story of King Sejong museum beneath the statue to see the actual letter shapes and the inventions of his reign."
+    },
+    "yi": {
+      "spot": "Admiral Yi Sun-sin Statue",
+      "why": "Admiral Yi Sun-sin never lost a naval battle against the invading Japanese in the 1590s, famously winning at Myeongnyang with only thirteen ships, which is why his sword-bearing statue guards the plaza.",
+      "term": "geobukseon",
+      "romanization": "geo-buk-seon",
+      "tip": "Look for the model of his armored 'turtle ship' geobukseon in front of the statue — it was one of the world's first ironclad warships."
+    },
+    "cheonggyecheon": {
+      "spot": "Cheonggyecheon Stream",
+      "why": "Cheonggyecheon was buried under an elevated highway for decades until the city tore the road down in 2005 and restored the stream, turning gray concrete back into a green walkway through downtown Seoul.",
+      "term": "cheonggyecheon",
+      "romanization": "cheong-gye-cheon",
+      "tip": "Walk down to water level and follow it east — it's a cool, car-free shortcut, and after dark the whole stream is lit up."
+    },
+    "makgeolli": {
+      "spot": "Insadong Makgeolli Pub",
+      "why": "Makgeolli is an ancient milky rice wine that Korean farmers have drunk for centuries, and Insadong's old alleyways are full of cozy pubs that serve it from a brass kettle alongside savory pajeon pancakes.",
+      "term": "makgeolli",
+      "romanization": "mak-geol-li",
+      "tip": "Always pour for others and let them pour for you — filling your own cup is a small faux pas at a Korean table."
+    },
+    "tmoney": {
+      "spot": "CU Convenience Store",
+      "why": "T-money is Seoul's rechargeable transit card, sold at any convenience store like CU, and a single tap pays for the subway, buses and even snacks — making it the first thing every traveler should buy.",
+      "term": "T-money",
+      "romanization": "ti-mo-ni",
+      "tip": "Top it up with cash at the CU counter or a station machine, and tap on every leg of your trip to get free or discounted transfers within 30 minutes."
+    },
+    "kbeauty": {
+      "spot": "Myeongdong K-Beauty Street",
+      "why": "Myeongdong is the dense heart of Korea's cosmetics boom, where flagship skincare and makeup stores line both sides of the street and clerks wave free samples at passersby.",
+      "term": "hwajangpum",
+      "romanization": "hwa-jang-pum",
+      "tip": "Watch for '1+1' deals and show your passport for an instant tourist tax refund on bigger purchases."
+    },
+    "gyoja": {
+      "spot": "Myeongdong Gyoja",
+      "why": "Myeongdong Gyoja has served the same hand-cut kalguksu (knife-cut noodle soup) and dumplings since 1966, and the queue out the door is part of the experience.",
+      "term": "kalguksu",
+      "romanization": "kal-guk-su",
+      "tip": "The menu is tiny on purpose — just order the kalguksu, and the free spicy kimchi refills are a meal in themselves."
+    },
+    "nanta": {
+      "spot": "Nanta Cooking-Drum Show",
+      "why": "Nanta is Korea's longest-running non-verbal comedy show, set in a kitchen where chefs turn knives, pans and chopping boards into a samulnori-style drum performance.",
+      "term": "samulnori",
+      "romanization": "sa-mul-no-ri",
+      "tip": "It's wordless slapstick, so no Korean needed — sit near the front and you might get pulled on stage."
+    },
+    "deoksugung": {
+      "spot": "Deoksugung Palace",
+      "why": "Deoksugung is the only Seoul palace blending Korean halls with Western-style stone buildings, and its stone-wall road glows beautifully on an evening stroll.",
+      "term": "gungwol",
+      "romanization": "gung-wol",
+      "tip": "Catch the royal guard-changing ceremony at the main gate, then walk the famous Deoksugung stone-wall path at dusk."
+    },
+    "ntower": {
+      "spot": "N Seoul Tower",
+      "why": "Perched on Namsan mountain, N Seoul Tower lights up the skyline and its fences are blanketed in thousands of 'love locks' left by couples.",
+      "term": "Namsan",
+      "romanization": "nam-san",
+      "tip": "Take the Namsan cable car up for the view, and bring your own padlock if you want to add one to the love-lock fences."
+    },
+    "nogari": {
+      "spot": "Euljiro Nogari Alley",
+      "why": "By night Euljiro's old printing-and-hardware district fills with plastic stools and cheap draft beer, where office workers unwind over nogari (dried pollack) snacks.",
+      "term": "nogari",
+      "romanization": "no-ga-ri",
+      "tip": "Order a draft beer and dried pollack, grab a street-side stool, and you've found the city's most relaxed retro nightlife."
+    },
+    "busking": {
+      "spot": "Hongdae Busking Street",
+      "why": "Hongdae grew up around Hongik University's art school, so its streets fill nightly with free shows from indie bands, singers and B-boy crews.",
+      "term": "daebak",
+      "romanization": "dae-bak",
+      "tip": "Crowds and the best acts peak on Friday and Saturday nights after 9pm near Hongik University Station exit 9."
+    },
+    "noraebang": {
+      "spot": "Hongdae Noraebang",
+      "why": "A noraebang is a private 'song room' you rent by the hour with friends — Korea's favorite way to keep the night going after dinner and drinks.",
+      "term": "noraebang",
+      "romanization": "no-rae-bang",
+      "tip": "Look for a 'coin noraebang' if you're solo — pay per song instead of per hour and sing as little or as long as you like."
+    },
+    "bulgeum": {
+      "spot": "Hongdae Dance Club",
+      "why": "Hongdae is Seoul's late-night clubbing heart, and Koreans call a big Friday out 'bulgeum' — 'fiery Friday' — when the dance floors stay packed past sunrise.",
+      "term": "bulgeum",
+      "romanization": "bul-geum",
+      "tip": "The subway stops around midnight and restarts near 5:30am, so plan to either dance until the first train or budget for a taxi home."
+    },
+    "seonyudo": {
+      "spot": "Seonyudo Eco-Park",
+      "why": "Seonyudo is a small island in the Han River where an old water-filtration plant was reborn as a garden park — overgrown tanks and pipes are now ponds, walkways and greenery.",
+      "term": "seom",
+      "romanization": "seom",
+      "tip": "Reach it on foot over Seonyugyo, the pedestrian-only arch bridge — it's a calm, leafy escape ten minutes from Hongdae's noise."
+    },
+    "cafestreet": {
+      "spot": "Hongdae Café Street",
+      "why": "Hongdae has one of Seoul's densest clusters of themed and dessert cafés, where students nurse a single iced americano for hours between classes and shows.",
+      "term": "kape",
+      "romanization": "ka-pe",
+      "tip": "It's normal to order just one drink and stay all afternoon — bring a laptop and you'll fit right in with the locals."
+    },
+    "worldfood": {
+      "spot": "World Food Street",
+      "why": "Itaewon grew up next to the former US Army garrison in Yongsan, drawing soldiers, embassies and traders from everywhere, which is why one short street now packs Turkish, Thai, Indian, halal and Korean kitchens side by side.",
+      "term": "samgyeopsal",
+      "romanization": "sam-gyeop-sal",
+      "tip": "Order samgyeopsal at a Korean grill and cook the pork belly yourself — wrap a slice in lettuce with garlic and ssamjang and eat the whole parcel in one bite."
+    },
+    "mosque": {
+      "spot": "Seoul Central Mosque",
+      "why": "Seoul Central Mosque, opened in 1976 atop a hill in Itaewon, was Korea's first and is still its largest mosque, and the Muslim-friendly halal restaurants on the alley below grew up to serve its worshippers.",
+      "term": "Iseullam",
+      "romanization": "i-seul-lam",
+      "tip": "Visitors are welcome outside of prayer times — dress modestly with shoulders and knees covered, and the lane downhill is the place to find genuine halal food in Seoul."
+    },
+    "jazz": {
+      "spot": "All That Jazz",
+      "why": "All That Jazz opened in Itaewon in 1976 and is Korea's oldest jazz club, a tiny room where local and touring musicians have played live sets nearly every night for decades.",
+      "term": "jaejeu",
+      "romanization": "jae-jeu",
+      "tip": "Come for an evening set, order a drink, and let the band play — it's small and intimate, so arrive a little early to grab a seat near the stage."
+    },
+    "jjimjilbang": {
+      "spot": "Dragon Hill Spa",
+      "why": "A jjimjilbang is a Korean bathhouse-and-sauna spa, open around the clock, and Dragon Hill Spa in Yongsan is one of Seoul's biggest, with hot and cold pools, themed sauna rooms and floors warmed by ondol heating.",
+      "term": "jjimjilbang",
+      "romanization": "jjim-jil-bang",
+      "tip": "Shower before you soak, change into the loose spa clothes for the mixed sauna floors, and fold your towel into the famous little 'sheep-horn' hat to keep your head cool."
+    },
+    "ddp": {
+      "spot": "Dongdaemun Design Plaza",
+      "why": "The DDP is Zaha Hadid's flowing, silver, curve-only landmark — Seoul's hub for design fairs and fashion shows — and after dark its facade and the LED rose garden behind it light up the whole plaza.",
+      "term": "Dongdaemun",
+      "romanization": "dong-dae-mun",
+      "tip": "Come at night for the lit-up curves and the glowing LED roses out back, then browse the night market that pops up on the building's steps."
+    },
+    "fashion": {
+      "spot": "All-Night Fashion Malls",
+      "why": "Dongdaemun is Korea's wholesale fashion engine, where towers like Doota and Migliore keep their lights on past dawn so shop owners can buy stock in the small hours and tourists can shop whenever they like.",
+      "term": "syoping",
+      "romanization": "syo-ping",
+      "tip": "Browse retail floors in the evening but expect the wholesale basements to peak after midnight — pay cash and you can often haggle a small 'service' discount."
+    },
+    "pojangmacha": {
+      "spot": "Pojangmacha Street Food",
+      "why": "A pojangmacha is a tented street cart that comes alive at night, where you perch on a stool for cheap snacks and soju — most famously the gim-tteok-sun trio of gimbap, tteokbokki and sundae.",
+      "term": "pojangmacha",
+      "romanization": "po-jang-ma-cha",
+      "tip": "Order the gim-tteok-sun combo to taste all three at once, and dip the gimbap and sundae straight into the spicy tteokbokki sauce like the locals do."
+    },
+    "dakhanmari": {
+      "spot": "Dakhanmari Chicken-Noodle Alley",
+      "why": "Tucked in an alley near the old East Gate, Dongdaemun's dakhanmari restaurants have for decades served a whole chicken simmered in a clean, milky broth that you snip at the table and finish with kalguksu noodles.",
+      "term": "dakhanmari",
+      "romanization": "dak-han-ma-ri",
+      "tip": "Mix your own dipping sauce from the soy, vinegar and mustard on the table, and ask them to add kalguksu noodles to the leftover broth at the very end."
+    },
+    "garosugil": {
+      "spot": "Garosu-gil",
+      "why": "Garosu-gil means 'tree-lined street' in Korean, named for the row of ginkgo trees down its center that turn brilliant gold each autumn, and it grew from a quiet artists' lane into Gangnam's most stylish boutique-and-cafe stretch.",
+      "term": "ginkgo namu",
+      "romanization": "eun-haeng-na-mu",
+      "tip": "Skip the main avenue's big brands and duck into the narrow side alleys locals call 'Serosu-gil' for the independent boutiques and quieter cafes."
+    },
+    "coex": {
+      "spot": "COEX Media Facade",
+      "why": "The giant curved LED screen on the SM Town building at COEX uses an anamorphic illusion — art painted to the screen's curve — so its 'Wave' clip of water crashing against the glass looks genuinely three-dimensional, going viral worldwide in 2020.",
+      "term": "midieo paesadeu",
+      "romanization": "mi-di-eo-pae-sa-deu",
+      "tip": "Watch from the open plaza below after dark when the screen is brightest, and explore the COEX Mall underneath for Starfield Library's two-story walls of books."
+    },
+    "riverbike": {
+      "spot": "Han River Ttareungi Ride",
+      "why": "Ttareungi is Seoul's mint-green public bike-share system, and the flat, dedicated cycle paths running for miles along both banks of the Han River make a sunset ride one of the city's most beloved free pleasures.",
+      "term": "Ttareungi",
+      "romanization": "tta-reung-i",
+      "tip": "Buy a short-term pass in the bike app, unlock any docked Ttareungi, and ride west toward the bridges at golden hour — drop it at any docking station along the river when you stop."
+    },
+    "ramyeon": {
+      "spot": "Riverside Convenience-Store Ramyeon",
+      "why": "Han River convenience stores have self-serve hot-water machines so you can cook a cup of instant ramyeon and eat it on the grass by the water — a cheap, beloved ritual, often paired with fried chicken and beer (chimaek) on a Friday night.",
+      "term": "ramyeon",
+      "romanization": "ra-myeon",
+      "tip": "Buy the cup inside, peel the lid halfway and use the in-store machine for hot water, then grab a riverbank spot facing the bridges as they light up after dark."
+    },
+    "banpo": {
+      "spot": "Banpo Moonlight Rainbow Fountain",
+      "why": "The Banpo Bridge Moonlight Rainbow Fountain is the world's longest bridge fountain, with nozzles along both sides shooting water in colored arcs choreographed to music on spring-to-autumn evenings.",
+      "term": "mujigae bunsu",
+      "romanization": "mu-ji-gae-bun-su",
+      "tip": "Shows run several times a night from spring through autumn — check the schedule and watch from Banpo Hangang Park or a river cruise for the best angle on the colored water."
+    },
+    "cruise": {
+      "spot": "Han River Night Cruise",
+      "why": "Evening cruises glide along the Han past the illuminated bridges and skyline, and the loop is timed so you can watch the Banpo Bridge fountain light up the water from below — the city looks entirely different from the river at night.",
+      "term": "yuramseon",
+      "romanization": "yu-ram-seon",
+      "tip": "Take a night sailing for the lit-up bridges and skyline, and head to the open upper deck for the breeze and the clearest view of the Banpo fountain show."
+    }
+  },
+  "vocab": [
+    {
+      "term": "daebak",
+      "romanization": "dae-bak",
+      "meaning": "awesome / jackpot — an exclamation of amazement"
+    },
+    {
+      "term": "makgeolli",
+      "romanization": "mak-geol-li",
+      "meaning": "milky, lightly sparkling rice wine, often served in a kettle"
+    },
+    {
+      "term": "soju",
+      "romanization": "so-ju",
+      "meaning": "clear distilled spirit, Korea's most popular liquor"
+    },
+    {
+      "term": "chimaek",
+      "romanization": "chi-maek",
+      "meaning": "fried chicken + beer (chicken + maekju), the classic pairing"
+    },
+    {
+      "term": "hanok",
+      "romanization": "ha-nok",
+      "meaning": "traditional Korean house with tiled roof and ondol floor heating"
+    },
+    {
+      "term": "hanbok",
+      "romanization": "han-bok",
+      "meaning": "traditional Korean dress; rent one for free palace entry"
+    },
+    {
+      "term": "dancheong",
+      "romanization": "dan-cheong",
+      "meaning": "the five-color painted patterns on palace eaves and temple beams"
+    },
+    {
+      "term": "jjimjilbang",
+      "romanization": "jjim-jil-bang",
+      "meaning": "Korean bathhouse and sauna spa, open around the clock"
+    },
+    {
+      "term": "noraebang",
+      "romanization": "no-rae-bang",
+      "meaning": "private karaoke 'song room' rented by the hour"
+    },
+    {
+      "term": "pojangmacha",
+      "romanization": "po-jang-ma-cha",
+      "meaning": "tented street-food cart serving snacks and drinks at night"
+    },
+    {
+      "term": "bulgeum",
+      "romanization": "bul-geum",
+      "meaning": "'fiery Friday' — going out hard on a Friday night"
+    },
+    {
+      "term": "mukbang",
+      "romanization": "muk-bang",
+      "meaning": "an 'eating broadcast' where a host eats large amounts on camera"
+    },
+    {
+      "term": "samgyeopsal",
+      "romanization": "sam-gyeop-sal",
+      "meaning": "grilled pork belly, cooked at the table and wrapped in lettuce"
+    },
+    {
+      "term": "gim-tteok-sun",
+      "romanization": "gim-tteok-sun",
+      "meaning": "a street-food trio of gimbap, tteokbokki and sundae"
+    },
+    {
+      "term": "T-money",
+      "romanization": "ti-mo-ni",
+      "meaning": "rechargeable transit card for subway, bus and convenience stores"
+    },
+    {
+      "term": "Ttareungi",
+      "romanization": "tta-reung-i",
+      "meaning": "Seoul's public bike-share system for riding along the Han River"
+    },
+    {
+      "term": "ondol",
+      "romanization": "on-dol",
+      "meaning": "traditional under-floor heating that warms a room from below"
+    }
+  ],
+  "tips": [
+    {
+      "title": "Free public WiFi",
+      "text": "Look for free public WiFi across Seoul's subway stations, buses and busy streets — connect to the official 'Seoul' networks to stay online for free."
+    },
+    {
+      "title": "Oasis tumbler refill",
+      "text": "Bring a reusable tumbler and refill your water for free at Seoul's public 'Arisu' and Oasis refill points instead of buying bottles."
+    },
+    {
+      "title": "Ansimi safe-return",
+      "text": "Walking home late? Seoul's Ansimi safe-return service lets you share your route so the city's safe-return scouts and CCTV network can keep an eye out until you're home."
+    },
+    {
+      "title": "Transit transfer discounts",
+      "text": "Tap your T-money card on every leg of a trip — transfers between subway and bus within 30 minutes are discounted or free, so you only pay once for a chained journey."
+    },
+    {
+      "title": "Culture Day = free palace entry",
+      "text": "On the last Wednesday of each month — Korea's Culture Day — the royal palaces like Gyeongbokgung open their gates for free (and renting a hanbok gets you in free any day)."
+    },
+    {
+      "title": "Last-train times",
+      "text": "Seoul's subway stops running around midnight, so check the last-train time for your line before a late night — otherwise it's a night bus or a taxi home."
+    }
+  ]
+}
